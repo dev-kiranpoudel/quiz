@@ -1378,5 +1378,2903 @@
         "explanationNe": "महालेखा परीक्षकले अदालत, संसद, नेपाली सेना र प्रहरी लगायत सबै संघीय र प्रदेश सरकारी कार्यालयको लेखापरीक्षण गर्छ।"
       }
     ]
+  },
+  "2026-12-11": {
+    "id": "2026-12-11",
+    "title": "Challenge #286",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1095,
+        "questionEn": "Each Province's Provincial Head is appointed by whom?",
+        "questionNe": "प्रत्येक प्रदेशको प्रदेश प्रमुख कसले नियुक्त गर्छ?",
+        "options": [
+          {
+            "textEn": "The Chief Minister",
+            "textNe": "मुख्यमन्त्री"
+          },
+          {
+            "textEn": "The President",
+            "textNe": "राष्ट्रपति"
+          },
+          {
+            "textEn": "The Chief Justice",
+            "textNe": "प्रधान न्यायाधीश"
+          },
+          {
+            "textEn": "The Provincial Assembly",
+            "textNe": "प्रदेश सभा"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The President appoints one Provincial Head for each Province.",
+        "explanationNe": "राष्ट्रपतिले प्रत्येक प्रदेशका लागि एक प्रदेश प्रमुख नियुक्त गर्छन्।"
+      },
+      {
+        "id": 1096,
+        "questionEn": "A Province's legislature is made up of how many chambers?",
+        "questionNe": "प्रदेशको व्यवस्थापिकामा कति सदन हुन्छन्?",
+        "options": [
+          {
+            "textEn": "One",
+            "textNe": "एक"
+          },
+          {
+            "textEn": "Two",
+            "textNe": "दुई"
+          },
+          {
+            "textEn": "Three",
+            "textNe": "तीन"
+          },
+          {
+            "textEn": "Four",
+            "textNe": "चार"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "A Province's legislature has a single house, called the Provincial Assembly.",
+        "explanationNe": "प्रदेशको व्यवस्थापिका एकसदनात्मक हुन्छ, जसलाई प्रदेश सभा भनिन्छ।"
+      },
+      {
+        "id": 1097,
+        "questionEn": "How long is the term of a Mayor once elected?",
+        "questionNe": "निर्वाचित नगर प्रमुखको पदावधि कति वर्षको हुन्छ?",
+        "options": [
+          {
+            "textEn": "2 years",
+            "textNe": "२ वर्ष"
+          },
+          {
+            "textEn": "10 years",
+            "textNe": "१० वर्ष"
+          },
+          {
+            "textEn": "5 years",
+            "textNe": "५ वर्ष"
+          },
+          {
+            "textEn": "Until age 70",
+            "textNe": "७० वर्ष उमेर नपुगेसम्म"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "The Mayor, Deputy Mayor, Ward Chairpersons and members serve five years from the date they are elected.",
+        "explanationNe": "नगर प्रमुख, उपप्रमुख, वडा अध्यक्ष र सदस्यको पदावधि निर्वाचित भएको मितिले पाँच वर्षको हुन्छ।"
+      },
+      {
+        "id": 1098,
+        "questionEn": "What is the minimum age to become a Provincial Head?",
+        "questionNe": "प्रदेश प्रमुख हुन कम्तीमा कति वर्ष उमेर पूरा भएको हुनुपर्छ?",
+        "options": [
+          {
+            "textEn": "21 years",
+            "textNe": "२१ वर्ष"
+          },
+          {
+            "textEn": "35 years",
+            "textNe": "३५ वर्ष"
+          },
+          {
+            "textEn": "50 years",
+            "textNe": "५० वर्ष"
+          },
+          {
+            "textEn": "65 years",
+            "textNe": "६५ वर्ष"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "A Provincial Head must have completed 35 years of age and be qualified to be a member of the Federal Parliament.",
+        "explanationNe": "प्रदेश प्रमुख हुन पैंतीस वर्ष उमेर पूरा भएको र संघीय संसदको सदस्य हुन योग्य भएको हुनुपर्छ।"
+      },
+      {
+        "id": 1099,
+        "questionEn": "How are Provincial Assembly members divided between the two electoral systems?",
+        "questionNe": "प्रदेश सभाका सदस्यहरू दुई निर्वाचन प्रणालीबीच कसरी बाँडिन्छन्?",
+        "options": [
+          {
+            "textEn": "60% first-past-the-post, 40% proportional",
+            "textNe": "६० प्रतिशत पहिलो हुने निर्वाचित हुने, ४० प्रतिशत समानुपातिक"
+          },
+          {
+            "textEn": "All by proportional representation",
+            "textNe": "सबै समानुपातिक प्रणालीबाट"
+          },
+          {
+            "textEn": "All nominated by the Chief Minister",
+            "textNe": "सबै मुख्यमन्त्रीबाट मनोनीत"
+          },
+          {
+            "textEn": "Half elected, half nominated by the President",
+            "textNe": "आधा निर्वाचित, आधा राष्ट्रपतिबाट मनोनीत"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "Sixty percent of Provincial Assembly members are elected by first-past-the-post and forty percent by proportional representation.",
+        "explanationNe": "प्रदेश सभाका साठी प्रतिशत सदस्य पहिलो हुने निर्वाचित हुने प्रणाली र चालीस प्रतिशत समानुपातिक प्रणालीबाट निर्वाचित हुन्छन्।"
+      }
+    ]
+  },
+  "2026-12-12": {
+    "id": "2026-12-12",
+    "title": "Challenge #287",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1100,
+        "questionEn": "What is the single-house legislature of a Province called?",
+        "questionNe": "प्रदेशको एकसदनात्मक व्यवस्थापिकालाई के भनिन्छ?",
+        "options": [
+          {
+            "textEn": "National Assembly",
+            "textNe": "राष्ट्रिय सभा"
+          },
+          {
+            "textEn": "District Assembly",
+            "textNe": "जिल्ला सभा"
+          },
+          {
+            "textEn": "Provincial Assembly",
+            "textNe": "प्रदेश सभा"
+          },
+          {
+            "textEn": "Constituent Assembly",
+            "textNe": "संविधान सभा"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "Each Province has one legislative house, the Provincial Assembly.",
+        "explanationNe": "प्रत्येक प्रदेशको व्यवस्थापिका एउटै सदनको हुन्छ, जसलाई प्रदेश सभा भनिन्छ।"
+      },
+      {
+        "id": 1101,
+        "questionEn": "For how many years does a Village Executive Chairperson serve after being elected?",
+        "questionNe": "गाउँ कार्यपालिकाका अध्यक्षले निर्वाचित भएपछि कति वर्ष पदमा रहन्छन्?",
+        "options": [
+          {
+            "textEn": "5 years",
+            "textNe": "५ वर्ष"
+          },
+          {
+            "textEn": "1 year",
+            "textNe": "१ वर्ष"
+          },
+          {
+            "textEn": "8 years",
+            "textNe": "८ वर्ष"
+          },
+          {
+            "textEn": "For life",
+            "textNe": "आजीवन"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "Like Mayors, village Chairpersons and Vice-Chairpersons serve five years from the date of election.",
+        "explanationNe": "नगर प्रमुखजस्तै गाउँ कार्यपालिकाका अध्यक्ष र उपाध्यक्षको पदावधि पनि निर्वाचित भएको मितिले पाँच वर्षको हुन्छ।"
+      },
+      {
+        "id": 1102,
+        "questionEn": "Nepal's form of government is described as what kind of system?",
+        "questionNe": "नेपालको शासकीय स्वरूपलाई कस्तो प्रणाली भनिएको छ?",
+        "options": [
+          {
+            "textEn": "Absolute monarchy",
+            "textNe": "निरंकुश राजतन्त्र"
+          },
+          {
+            "textEn": "Multi-party federal democratic republican parliamentary system",
+            "textNe": "बहुदलीय संघीय लोकतान्त्रिक गणतन्त्रात्मक संसदीय शासन प्रणाली"
+          },
+          {
+            "textEn": "One-party state",
+            "textNe": "एकदलीय शासन"
+          },
+          {
+            "textEn": "Military rule",
+            "textNe": "सैनिक शासन"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "Nepal's government is a multi-party, competitive, federal, democratic, republican, parliamentary system based on pluralism.",
+        "explanationNe": "नेपालको शासकीय स्वरूप बहुलवादमा आधारित बहुदलीय प्रतिस्पर्धात्मक संघीय लोकतान्त्रिक गणतन्त्रात्मक संसदीय शासन प्रणाली हो।"
+      },
+      {
+        "id": 1103,
+        "questionEn": "Can a 30-year-old be appointed as a Provincial Head?",
+        "questionNe": "३० वर्षको व्यक्ति प्रदेश प्रमुखमा नियुक्त हुन सक्छ?",
+        "options": [
+          {
+            "textEn": "Yes, there is no age limit",
+            "textNe": "सक्छ, उमेरको कुनै सीमा छैन"
+          },
+          {
+            "textEn": "Yes, the minimum age is 25",
+            "textNe": "सक्छ, न्यूनतम उमेर २५ वर्ष हो"
+          },
+          {
+            "textEn": "No, the person must have completed 35 years",
+            "textNe": "सक्दैन, पैंतीस वर्ष उमेर पूरा भएको हुनुपर्छ"
+          },
+          {
+            "textEn": "No, only retired judges can be appointed",
+            "textNe": "सक्दैन, अवकाशप्राप्त न्यायाधीश मात्र नियुक्त हुन सक्छन्"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "A Provincial Head must have completed 35 years of age.",
+        "explanationNe": "प्रदेश प्रमुख हुन पैंतीस वर्ष उमेर पूरा भएको हुनुपर्छ।"
+      },
+      {
+        "id": 1104,
+        "questionEn": "When a President's five-year term ends, who keeps doing the President's work?",
+        "questionNe": "राष्ट्रपतिको पाँच वर्षे पदावधि सकिएपछि राष्ट्रपतिको काम कसले गर्छ?",
+        "options": [
+          {
+            "textEn": "The same President, until the newly elected President takes office",
+            "textNe": "नयाँ निर्वाचित राष्ट्रपतिले पदभार नसम्हालेसम्म सोही राष्ट्रपति"
+          },
+          {
+            "textEn": "The Chief Justice",
+            "textNe": "प्रधान न्यायाधीश"
+          },
+          {
+            "textEn": "The Prime Minister",
+            "textNe": "प्रधानमन्त्री"
+          },
+          {
+            "textEn": "The Speaker of the House of Representatives",
+            "textNe": "प्रतिनिधि सभाका सभामुख"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "A President whose term has ended keeps working until the next elected President takes office.",
+        "explanationNe": "पदावधि सकिएका राष्ट्रपतिले अर्को निर्वाचित राष्ट्रपतिले पदभार नसम्हालेसम्म काम गर्छन्।"
+      }
+    ]
+  },
+  "2026-12-13": {
+    "id": "2026-12-13",
+    "title": "Challenge #288",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1105,
+        "questionEn": "In whom are Nepal's sovereignty and state authority vested?",
+        "questionNe": "नेपालको सार्वभौमसत्ता र राजकीयसत्ता कसमा निहित छ?",
+        "options": [
+          {
+            "textEn": "The President",
+            "textNe": "राष्ट्रपति"
+          },
+          {
+            "textEn": "The Federal Parliament",
+            "textNe": "संघीय संसद"
+          },
+          {
+            "textEn": "The Nepali people",
+            "textNe": "नेपाली जनता"
+          },
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "Sovereignty and state authority belong to the Nepali people and are used as the Constitution provides.",
+        "explanationNe": "नेपालको सार्वभौमसत्ता र राजकीयसत्ता नेपाली जनतामा निहित छ र संविधान बमोजिम प्रयोग हुन्छ।"
+      },
+      {
+        "id": 1106,
+        "questionEn": "Which languages are the languages of the nation (राष्ट्रभाषा)?",
+        "questionNe": "कुन भाषाहरू राष्ट्रभाषा हुन्?",
+        "options": [
+          {
+            "textEn": "Only Nepali",
+            "textNe": "नेपाली भाषा मात्र"
+          },
+          {
+            "textEn": "All mother tongues spoken in Nepal",
+            "textNe": "नेपालमा बोलिने सबै मातृभाषाहरू"
+          },
+          {
+            "textEn": "Only Nepali and English",
+            "textNe": "नेपाली र अंग्रेजी मात्र"
+          },
+          {
+            "textEn": "Only languages with their own script",
+            "textNe": "आफ्नै लिपि भएका भाषा मात्र"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "Every mother tongue spoken in Nepal is a language of the nation.",
+        "explanationNe": "नेपालमा बोलिने सबै मातृभाषाहरू राष्ट्रभाषा हुन्।"
+      },
+      {
+        "id": 1107,
+        "questionEn": "What white emblem is in the lower part of Nepal's national flag?",
+        "questionNe": "नेपालको राष्ट्रिय झण्डाको तल्लो भागमा कुन सेतो आकार अंकित छ?",
+        "options": [
+          {
+            "textEn": "A twelve-rayed sun",
+            "textNe": "बाह्र कोणयुक्त सूर्य"
+          },
+          {
+            "textEn": "A crescent moon",
+            "textNe": "खुर्पे चन्द्र"
+          },
+          {
+            "textEn": "A rhododendron",
+            "textNe": "लालीगुराँस"
+          },
+          {
+            "textEn": "A mountain peak",
+            "textNe": "हिमालको चुचुरो"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The flag shows a white crescent moon in the upper part and a white twelve-rayed sun in the lower part.",
+        "explanationNe": "झण्डाको माथिल्लो भागमा सेतो खुर्पे चन्द्र र तल्लो भागमा बाह्र कोणयुक्त सेतो सूर्य अंकित छ।"
+      },
+      {
+        "id": 1108,
+        "questionEn": "What colours are the base and border of Nepal's national flag?",
+        "questionNe": "नेपालको राष्ट्रिय झण्डाको भुइँ र किनारा कुन रंगका छन्?",
+        "options": [
+          {
+            "textEn": "Green base, white border",
+            "textNe": "हरियो भुइँ, सेतो किनारा"
+          },
+          {
+            "textEn": "Crimson base, deep blue border",
+            "textNe": "सिम्रिक भुइँ, गाढा नीलो किनारा"
+          },
+          {
+            "textEn": "White base, gold border",
+            "textNe": "सेतो भुइँ, सुनौलो किनारा"
+          },
+          {
+            "textEn": "Blue base, black border",
+            "textNe": "नीलो भुइँ, कालो किनारा"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The national flag has a crimson base with deep blue borders.",
+        "explanationNe": "राष्ट्रिय झण्डाको भुइँ सिम्रिक रंगको र किनारा गाढा नीलो रंगको हुन्छ।"
+      },
+      {
+        "id": 1109,
+        "questionEn": "A person whose father or mother was a Nepali citizen at the time of their birth is a citizen of Nepal by what basis?",
+        "questionNe": "जन्म हुँदाका बखत बाबु वा आमा नेपालको नागरिक रहेको व्यक्ति कुन आधारमा नेपालको नागरिक ठहर्छ?",
+        "options": [
+          {
+            "textEn": "By descent",
+            "textNe": "वंशजको आधारमा"
+          },
+          {
+            "textEn": "Naturalized citizenship",
+            "textNe": "अंगीकृत नागरिकता"
+          },
+          {
+            "textEn": "Honorary citizenship",
+            "textNe": "सम्मानार्थ नागरिकता"
+          },
+          {
+            "textEn": "Non-resident citizenship",
+            "textNe": "गैरआवासीय नागरिकता"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "A person domiciled in Nepal whose father or mother was a Nepali citizen at their birth is a citizen by descent.",
+        "explanationNe": "नेपालमा स्थायी बसोबास भएको र जन्म हुँदा बाबु वा आमा नेपाली नागरिक रहेको व्यक्ति वंशजको आधारमा नागरिक ठहर्छ।"
+      }
+    ]
+  },
+  "2026-12-14": {
+    "id": "2026-12-14",
+    "title": "Challenge #289",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1110,
+        "questionEn": "Every citizen has the right to live in what kind of environment?",
+        "questionNe": "प्रत्येक नागरिकलाई कस्तो वातावरणमा बाँच्न पाउने हक छ?",
+        "options": [
+          {
+            "textEn": "A clean and healthy environment",
+            "textNe": "स्वच्छ र स्वस्थ वातावरण"
+          },
+          {
+            "textEn": "A tax-free environment",
+            "textNe": "करमुक्त वातावरण"
+          },
+          {
+            "textEn": "A city of their choice, paid by the State",
+            "textNe": "राज्यको खर्चमा आफूले रोजेको शहर"
+          },
+          {
+            "textEn": "A fully forested area",
+            "textNe": "पूरै वन क्षेत्र"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The right to a clean environment lets every citizen live in a clean and healthy environment.",
+        "explanationNe": "स्वच्छ वातावरणको हकअन्तर्गत प्रत्येक नागरिकलाई स्वच्छ र स्वस्थ वातावरणमा बाँच्न पाउने हक छ।"
+      },
+      {
+        "id": 1111,
+        "questionEn": "Under the right against exploitation (Article 29), what may never be done to anyone?",
+        "questionNe": "शोषण विरुद्धको हक (धारा २९) अनुसार कसैलाई पनि के गर्न पाइँदैन?",
+        "options": [
+          {
+            "textEn": "Charge them income tax",
+            "textNe": "आयमा कर लगाउन"
+          },
+          {
+            "textEn": "Sell them or hold them as a slave",
+            "textNe": "बेचबिखन गर्न वा दास बनाउन"
+          },
+          {
+            "textEn": "Ask them to vote",
+            "textNe": "मतदान गर्न अनुरोध गर्न"
+          },
+          {
+            "textEn": "Give them a passport",
+            "textNe": "राहदानी दिन"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "No one may be trafficked or held as a slave or bonded labourer.",
+        "explanationNe": "कसैलाई पनि बेचबिखन गर्न, दास वा बाँधा बनाउन पाइँदैन।"
+      },
+      {
+        "id": 1112,
+        "questionEn": "Besides the right to employment, what else does every citizen have a right to?",
+        "questionNe": "रोजगारीको हकका साथै प्रत्येक नागरिकलाई अरू केको हक छ?",
+        "options": [
+          {
+            "textEn": "To choose their employment",
+            "textNe": "रोजगारीको छनौट गर्न पाउने"
+          },
+          {
+            "textEn": "To a government job for life",
+            "textNe": "आजीवन सरकारी जागिर पाउने"
+          },
+          {
+            "textEn": "To work without paying any tax",
+            "textNe": "कुनै कर नतिरी काम गर्ने"
+          },
+          {
+            "textEn": "To pick their own boss in any company",
+            "textNe": "कुनै पनि कम्पनीमा आफ्नो हाकिम आफैं छान्ने"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "Every citizen has the right to employment and the right to choose their employment.",
+        "explanationNe": "प्रत्येक नागरिकलाई रोजगारीको हक र रोजगारीको छनौट गर्न पाउने हक छ।"
+      },
+      {
+        "id": 1113,
+        "questionEn": "What does a victim of crime have the right to know about their case?",
+        "questionNe": "अपराध पीडितलाई आफू पीडित भएको मुद्दाबारे के जान्न पाउने हक छ?",
+        "options": [
+          {
+            "textEn": "The judge's home address",
+            "textNe": "न्यायाधीशको घरको ठेगाना"
+          },
+          {
+            "textEn": "How the investigation and proceedings are going",
+            "textNe": "अनुसन्धान तथा कारबाही सम्बन्धी जानकारी"
+          },
+          {
+            "textEn": "The accused person's bank balance",
+            "textNe": "अभियुक्तको बैंक मौज्दात"
+          },
+          {
+            "textEn": "Nothing until the case ends",
+            "textNe": "मुद्दा नसकिएसम्म केही पनि होइन"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "A victim of crime has the right to get information about the investigation and proceedings of their case.",
+        "explanationNe": "अपराध पीडितलाई आफू पीडित भएको मुद्दाको अनुसन्धान तथा कारबाहीबारे जानकारी पाउने हक छ।"
+      },
+      {
+        "id": 1114,
+        "questionEn": "For what purpose may the State acquire a person's property?",
+        "questionNe": "राज्यले कुनै व्यक्तिको सम्पत्ति कुन प्रयोजनका लागि अधिग्रहण गर्न सक्छ?",
+        "options": [
+          {
+            "textEn": "For public interest",
+            "textNe": "सार्वजनिक हितका लागि"
+          },
+          {
+            "textEn": "To fund a political party",
+            "textNe": "राजनीतिक दललाई कोष दिन"
+          },
+          {
+            "textEn": "Whenever a minister wants it",
+            "textNe": "मन्त्रीले चाहेको बेला"
+          },
+          {
+            "textEn": "To give it to a neighbour",
+            "textNe": "छिमेकीलाई दिन"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The State may acquire private property only for public interest, with compensation as set by law.",
+        "explanationNe": "राज्यले सार्वजनिक हितका लागि मात्र व्यक्तिको सम्पत्ति अधिग्रहण गर्न सक्छ, र क्षतिपूर्ति कानून बमोजिम हुन्छ।"
+      }
+    ]
+  },
+  "2026-12-15": {
+    "id": "2026-12-15",
+    "title": "Challenge #290",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1115,
+        "questionEn": "For how many years is a President elected?",
+        "questionNe": "राष्ट्रपतिको पदावधि कति वर्षको हुन्छ?",
+        "options": [
+          {
+            "textEn": "2 years",
+            "textNe": "२ वर्ष"
+          },
+          {
+            "textEn": "5 years",
+            "textNe": "५ वर्ष"
+          },
+          {
+            "textEn": "7 years",
+            "textNe": "७ वर्ष"
+          },
+          {
+            "textEn": "10 years",
+            "textNe": "१० वर्ष"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The President serves five years from the date of election.",
+        "explanationNe": "राष्ट्रपतिको पदावधि निर्वाचित भएको मितिले पाँच वर्षको हुन्छ।"
+      },
+      {
+        "id": 1116,
+        "questionEn": "In which body is the executive power of Nepal vested?",
+        "questionNe": "नेपालको कार्यकारिणी अधिकार कसमा निहित हुन्छ?",
+        "options": [
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          },
+          {
+            "textEn": "The National Assembly",
+            "textNe": "राष्ट्रिय सभा"
+          },
+          {
+            "textEn": "The Council of Ministers",
+            "textNe": "मन्त्रिपरिषद्"
+          },
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "Nepal's executive power is vested in the Council of Ministers, under the Constitution and law.",
+        "explanationNe": "संविधान र कानून बमोजिम नेपालको कार्यकारिणी अधिकार मन्त्रिपरिषद्मा निहित हुन्छ।"
+      },
+      {
+        "id": 1117,
+        "questionEn": "When the President is not present, who carries out the President's duties?",
+        "questionNe": "राष्ट्रपतिको अनुपस्थितिमा राष्ट्रपतिका कार्यहरू कसले गर्छ?",
+        "options": [
+          {
+            "textEn": "The Vice-President",
+            "textNe": "उपराष्ट्रपति"
+          },
+          {
+            "textEn": "The Chief of the Army",
+            "textNe": "प्रधान सेनापति"
+          },
+          {
+            "textEn": "The Chief Election Commissioner",
+            "textNe": "प्रमुख निर्वाचन आयुक्त"
+          },
+          {
+            "textEn": "The oldest Minister",
+            "textNe": "सबैभन्दा जेठा मन्त्री"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "When the President is absent, the Vice-President carries out the President's functions.",
+        "explanationNe": "राष्ट्रपतिको अनुपस्थितिमा उपराष्ट्रपतिले राष्ट्रपतिका कार्यहरू गर्छन्।"
+      },
+      {
+        "id": 1118,
+        "questionEn": "Members of which bodies form the electoral college that chooses the President?",
+        "questionNe": "राष्ट्रपति चयन गर्ने निर्वाचक मण्डल कुन निकायका सदस्यहरूबाट बन्छ?",
+        "options": [
+          {
+            "textEn": "The District Assemblies",
+            "textNe": "जिल्ला सभाहरू"
+          },
+          {
+            "textEn": "The Federal Parliament and the Provincial Assemblies",
+            "textNe": "संघीय संसद र प्रदेश सभा"
+          },
+          {
+            "textEn": "The Council of Ministers",
+            "textNe": "मन्त्रिपरिषद्"
+          },
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The President is elected by an electoral college made up of members of the Federal Parliament and the Provincial Assemblies.",
+        "explanationNe": "राष्ट्रपतिको निर्वाचन संघीय संसद र प्रदेश सभाका सदस्य मतदाता रहेको निर्वाचक मण्डलबाट हुन्छ।"
+      },
+      {
+        "id": 1119,
+        "questionEn": "What must be different about the President and the Vice-President?",
+        "questionNe": "राष्ट्रपति र उपराष्ट्रपतिबीच के फरक हुनुपर्छ?",
+        "options": [
+          {
+            "textEn": "Their political party",
+            "textNe": "राजनीतिक दल"
+          },
+          {
+            "textEn": "Their province of birth",
+            "textNe": "जन्मेको प्रदेश"
+          },
+          {
+            "textEn": "Their sex or community",
+            "textNe": "लिंग वा समुदाय"
+          },
+          {
+            "textEn": "Their level of education",
+            "textNe": "शैक्षिक योग्यता"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "The President and Vice-President must be elected so that they represent different sexes or communities.",
+        "explanationNe": "राष्ट्रपति र उपराष्ट्रपतिको निर्वाचन फरक फरक लिंग वा समुदायको प्रतिनिधित्व हुने गरी गर्नुपर्छ।"
+      }
+    ]
+  },
+  "2026-12-16": {
+    "id": "2026-12-16",
+    "title": "Challenge #291",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1120,
+        "questionEn": "What are the two Houses of the Federal Parliament?",
+        "questionNe": "संघीय संसदका दुई सदन कुन कुन हुन्?",
+        "options": [
+          {
+            "textEn": "House of Representatives and National Assembly",
+            "textNe": "प्रतिनिधि सभा र राष्ट्रिय सभा"
+          },
+          {
+            "textEn": "Provincial Assembly and Village Assembly",
+            "textNe": "प्रदेश सभा र गाउँ सभा"
+          },
+          {
+            "textEn": "Council of Ministers and Supreme Court",
+            "textNe": "मन्त्रिपरिषद् र सर्वोच्च अदालत"
+          },
+          {
+            "textEn": "Constituent Assembly and District Assembly",
+            "textNe": "संविधान सभा र जिल्ला सभा"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The Federal Parliament has two Houses: the House of Representatives and the National Assembly.",
+        "explanationNe": "संघीय संसदमा प्रतिनिधि सभा र राष्ट्रिय सभा नामका दुई सदन छन्।"
+      },
+      {
+        "id": 1121,
+        "questionEn": "Unless dissolved earlier, how long is the term of the House of Representatives?",
+        "questionNe": "अगावै विघटन नभएमा प्रतिनिधि सभाको कार्यकाल कति वर्षको हुन्छ?",
+        "options": [
+          {
+            "textEn": "3 years",
+            "textNe": "३ वर्ष"
+          },
+          {
+            "textEn": "8 years",
+            "textNe": "८ वर्ष"
+          },
+          {
+            "textEn": "5 years",
+            "textNe": "५ वर्ष"
+          },
+          {
+            "textEn": "10 years",
+            "textNe": "१० वर्ष"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "The House of Representatives has a five-year term unless it is dissolved earlier.",
+        "explanationNe": "अगावै विघटन नभएमा प्रतिनिधि सभाको कार्यकाल पाँच वर्षको हुन्छ।"
+      },
+      {
+        "id": 1122,
+        "questionEn": "May a person sit in the House of Representatives and the National Assembly at the same time?",
+        "questionNe": "एउटै व्यक्ति एकै पटक प्रतिनिधि सभा र राष्ट्रिय सभा दुवैको सदस्य हुन सक्छ?",
+        "options": [
+          {
+            "textEn": "Yes, always",
+            "textNe": "सक्छ, जुनसुकै बेला"
+          },
+          {
+            "textEn": "No",
+            "textNe": "सक्दैन"
+          },
+          {
+            "textEn": "Yes, with the President's permission",
+            "textNe": "सक्छ, राष्ट्रपतिको अनुमतिमा"
+          },
+          {
+            "textEn": "Yes, if their party agrees",
+            "textNe": "सक्छ, दलले सहमति दिएमा"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "No one may be a member of both Houses at the same time.",
+        "explanationNe": "कुनै पनि व्यक्ति एकै पटक दुवै सदनको सदस्य हुन सक्दैन।"
+      },
+      {
+        "id": 1123,
+        "questionEn": "A candidate for the House of Representatives must have completed at least what age?",
+        "questionNe": "प्रतिनिधि सभाको सदस्य हुन कम्तीमा कति वर्ष उमेर पूरा भएको हुनुपर्छ?",
+        "options": [
+          {
+            "textEn": "18 years",
+            "textNe": "१८ वर्ष"
+          },
+          {
+            "textEn": "25 years",
+            "textNe": "२५ वर्ष"
+          },
+          {
+            "textEn": "35 years",
+            "textNe": "३५ वर्ष"
+          },
+          {
+            "textEn": "45 years",
+            "textNe": "४५ वर्ष"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "Members of the House of Representatives must be at least 25, and members of the National Assembly at least 35.",
+        "explanationNe": "प्रतिनिधि सभाका लागि पच्चीस वर्ष र राष्ट्रिय सभाका लागि पैंतीस वर्ष उमेर पूरा भएको हुनुपर्छ।"
+      },
+      {
+        "id": 1124,
+        "questionEn": "Of the Speaker and Deputy Speaker of the House of Representatives, at least one must be what?",
+        "questionNe": "प्रतिनिधि सभाका सभामुख र उपसभामुखमध्ये कम्तीमा एक जना को हुनुपर्छ?",
+        "options": [
+          {
+            "textEn": "A lawyer",
+            "textNe": "कानून व्यवसायी"
+          },
+          {
+            "textEn": "Over 60 years old",
+            "textNe": "६० वर्षभन्दा माथिको"
+          },
+          {
+            "textEn": "From the largest party",
+            "textNe": "सबैभन्दा ठूलो दलको"
+          },
+          {
+            "textEn": "A woman",
+            "textNe": "महिला"
+          }
+        ],
+        "correctAnswerIndex": 3,
+        "explanationEn": "One of the Speaker and Deputy Speaker must be a woman, and they must be from different parties.",
+        "explanationNe": "सभामुख र उपसभामुखमध्ये एक जना महिला हुनुपर्छ र दुवै फरक फरक दलका हुनुपर्छ।"
+      }
+    ]
+  },
+  "2026-12-17": {
+    "id": "2026-12-17",
+    "title": "Challenge #292",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1125,
+        "questionEn": "Which three levels of courts does the Constitution set up in Nepal?",
+        "questionNe": "संविधानले नेपालमा कुन तीन तहका अदालत व्यवस्था गरेको छ?",
+        "options": [
+          {
+            "textEn": "Supreme Court, High Court and District Court",
+            "textNe": "सर्वोच्च अदालत, उच्च अदालत र जिल्ला अदालत"
+          },
+          {
+            "textEn": "Supreme Court, Army Court and Police Court",
+            "textNe": "सर्वोच्च अदालत, सैनिक अदालत र प्रहरी अदालत"
+          },
+          {
+            "textEn": "Federal Court, Provincial Court and Village Court",
+            "textNe": "संघीय अदालत, प्रदेश अदालत र गाउँ अदालत"
+          },
+          {
+            "textEn": "Royal Court, Appeal Court and Ward Court",
+            "textNe": "राजदरबार अदालत, पुनरावेदन अदालत र वडा अदालत"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "Nepal's courts are the Supreme Court, the High Courts and the District Courts.",
+        "explanationNe": "नेपालमा सर्वोच्च अदालत, उच्च अदालत र जिल्ला अदालत रहन्छन्।"
+      },
+      {
+        "id": 1126,
+        "questionEn": "Which body has the final authority to interpret the Constitution and laws?",
+        "questionNe": "संविधान र कानूनको व्याख्या गर्ने अन्तिम अधिकार कसलाई छ?",
+        "options": [
+          {
+            "textEn": "The President",
+            "textNe": "राष्ट्रपति"
+          },
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          },
+          {
+            "textEn": "The Council of Ministers",
+            "textNe": "मन्त्रिपरिषद्"
+          },
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The Supreme Court has the final say on what the Constitution and laws mean.",
+        "explanationNe": "संविधान र कानूनको व्याख्या गर्ने अन्तिम अधिकार सर्वोच्च अदालतलाई छ।"
+      },
+      {
+        "id": 1127,
+        "questionEn": "Who appoints the Auditor General?",
+        "questionNe": "महालेखा परीक्षकको नियुक्ति कसले गर्छ?",
+        "options": [
+          {
+            "textEn": "The Speaker",
+            "textNe": "सभामुख"
+          },
+          {
+            "textEn": "The Minister of Finance",
+            "textNe": "अर्थमन्त्री"
+          },
+          {
+            "textEn": "The President, on the Constitutional Council's recommendation",
+            "textNe": "संवैधानिक परिषदको सिफारिसमा राष्ट्रपति"
+          },
+          {
+            "textEn": "The Chief Justice",
+            "textNe": "प्रधान न्यायाधीश"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "The President appoints the Auditor General on the recommendation of the Constitutional Council.",
+        "explanationNe": "राष्ट्रपतिले संवैधानिक परिषदको सिफारिसमा महालेखा परीक्षक नियुक्त गर्छन्।"
+      },
+      {
+        "id": 1128,
+        "questionEn": "How long is the term of the Chief Election Commissioner and Election Commissioners?",
+        "questionNe": "प्रमुख निर्वाचन आयुक्त र निर्वाचन आयुक्तको पदावधि कति वर्षको हुन्छ?",
+        "options": [
+          {
+            "textEn": "2 years",
+            "textNe": "२ वर्ष"
+          },
+          {
+            "textEn": "6 years",
+            "textNe": "६ वर्ष"
+          },
+          {
+            "textEn": "10 years",
+            "textNe": "१० वर्ष"
+          },
+          {
+            "textEn": "Until age 80",
+            "textNe": "८० वर्ष उमेर नपुगेसम्म"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "Election Commissioners serve six years from the date of appointment and cannot be reappointed.",
+        "explanationNe": "निर्वाचन आयुक्तहरूको पदावधि नियुक्ति भएको मितिले छ वर्षको हुन्छ र पुनः नियुक्ति हुन सक्दैन।"
+      },
+      {
+        "id": 1129,
+        "questionEn": "On whose recommendation does the President appoint the chairperson and members of the National Human Rights Commission?",
+        "questionNe": "राष्ट्रपतिले राष्ट्रिय मानव अधिकार आयोगका अध्यक्ष र सदस्यको नियुक्ति कसको सिफारिसमा गर्छन्?",
+        "options": [
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          },
+          {
+            "textEn": "The Constitutional Council",
+            "textNe": "संवैधानिक परिषद्"
+          },
+          {
+            "textEn": "The Chief Minister",
+            "textNe": "मुख्यमन्त्री"
+          },
+          {
+            "textEn": "The National Assembly",
+            "textNe": "राष्ट्रिय सभा"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The President appoints the chairperson and members of the National Human Rights Commission on the recommendation of the Constitutional Council.",
+        "explanationNe": "राष्ट्रपतिले संवैधानिक परिषद्को सिफारिसमा राष्ट्रिय मानव अधिकार आयोगका अध्यक्ष र सदस्य नियुक्त गर्छन्।"
+      }
+    ]
+  },
+  "2026-12-18": {
+    "id": "2026-12-18",
+    "title": "Challenge #293",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1130,
+        "questionEn": "In which body is the executive power of a Province vested?",
+        "questionNe": "प्रदेशको कार्यकारिणी अधिकार कसमा निहित हुन्छ?",
+        "options": [
+          {
+            "textEn": "The Provincial Council of Ministers",
+            "textNe": "प्रदेश मन्त्रिपरिषद्"
+          },
+          {
+            "textEn": "The High Court",
+            "textNe": "उच्च अदालत"
+          },
+          {
+            "textEn": "The District Assembly",
+            "textNe": "जिल्ला सभा"
+          },
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "A Province's executive power is vested in the Provincial Council of Ministers.",
+        "explanationNe": "प्रदेशको कार्यकारिणी अधिकार प्रदेश मन्त्रिपरिषद्मा निहित हुन्छ।"
+      },
+      {
+        "id": 1131,
+        "questionEn": "In each Province, the Provincial Head serves as the representative of whom?",
+        "questionNe": "प्रत्येक प्रदेशमा प्रदेश प्रमुख कसको प्रतिनिधिका रूपमा रहन्छ?",
+        "options": [
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          },
+          {
+            "textEn": "The Government of Nepal",
+            "textNe": "नेपाल सरकार"
+          },
+          {
+            "textEn": "The largest political party",
+            "textNe": "सबैभन्दा ठूलो राजनीतिक दल"
+          },
+          {
+            "textEn": "The Village Assemblies",
+            "textNe": "गाउँ सभाहरू"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "Each Province has a Provincial Head who represents the Government of Nepal.",
+        "explanationNe": "प्रत्येक प्रदेशमा नेपाल सरकारको प्रतिनिधिका रूपमा प्रदेश प्रमुख रहन्छ।"
+      },
+      {
+        "id": 1132,
+        "questionEn": "Why is there a District Assembly in each district?",
+        "questionNe": "प्रत्येक जिल्लामा जिल्ला सभा किन रहन्छ?",
+        "options": [
+          {
+            "textEn": "To try criminal cases",
+            "textNe": "फौजदारी मुद्दा हेर्न"
+          },
+          {
+            "textEn": "To elect the President",
+            "textNe": "राष्ट्रपति निर्वाचन गर्न"
+          },
+          {
+            "textEn": "To coordinate between the Village Bodies and Municipalities",
+            "textNe": "गाउँपालिका र नगरपालिकाहरूबीच समन्वय गर्न"
+          },
+          {
+            "textEn": "To print the district's own currency",
+            "textNe": "जिल्लाको छुट्टै मुद्रा छाप्न"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "A District Assembly coordinates the work of the Village Bodies and Municipalities within the district.",
+        "explanationNe": "जिल्ला सभाले जिल्लाभित्रका गाउँपालिका र नगरपालिकाहरूबीच समन्वय गर्छ।"
+      },
+      {
+        "id": 1133,
+        "questionEn": "In a Municipality, who coordinates the three-member Judicial Committee that settles local disputes?",
+        "questionNe": "नगरपालिकामा स्थानीय विवाद निरूपण गर्ने तीन सदस्यीय न्यायिक समितिको संयोजक को हुन्छ?",
+        "options": [
+          {
+            "textEn": "The Chief District Officer",
+            "textNe": "प्रमुख जिल्ला अधिकारी"
+          },
+          {
+            "textEn": "The District Judge",
+            "textNe": "जिल्ला न्यायाधीश"
+          },
+          {
+            "textEn": "The Deputy Mayor",
+            "textNe": "उपप्रमुख"
+          },
+          {
+            "textEn": "The Provincial Head",
+            "textNe": "प्रदेश प्रमुख"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "Each Municipality has a three-member Judicial Committee coordinated by the Deputy Mayor (in a Rural Municipality, by the Vice-Chairperson).",
+        "explanationNe": "प्रत्येक नगरपालिकामा उपप्रमुखको संयोजकत्वमा (गाउँपालिकामा उपाध्यक्षको संयोजकत्वमा) तीन सदस्यीय न्यायिक समिति रहन्छ।"
+      },
+      {
+        "id": 1134,
+        "questionEn": "At least what share of each party's members elected to a Provincial Assembly must be women?",
+        "questionNe": "प्रदेश सभामा प्रत्येक दलबाट निर्वाचित कुल सदस्यमध्ये कम्तीमा कति भाग महिला हुनुपर्छ?",
+        "options": [
+          {
+            "textEn": "One tenth",
+            "textNe": "दशांश"
+          },
+          {
+            "textEn": "One third",
+            "textNe": "एक तिहाइ"
+          },
+          {
+            "textEn": "Three quarters",
+            "textNe": "तीन चौथाइ"
+          },
+          {
+            "textEn": "There is no requirement",
+            "textNe": "कुनै व्यवस्था छैन"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "At least one third of the members each party sends to a Provincial Assembly must be women.",
+        "explanationNe": "प्रदेश सभामा प्रत्येक दलबाट निर्वाचित कुल सदस्यमध्ये कम्तीमा एक तिहाइ महिला हुनुपर्छ।"
+      }
+    ]
+  },
+  "2026-12-19": {
+    "id": "2026-12-19",
+    "title": "Challenge #294",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1135,
+        "questionEn": "According to the Constitution, who holds sovereignty in Nepal?",
+        "questionNe": "संविधान अनुसार नेपालमा सार्वभौमसत्ता कोसँग छ?",
+        "options": [
+          {
+            "textEn": "The Council of Ministers",
+            "textNe": "मन्त्रिपरिषद्"
+          },
+          {
+            "textEn": "The Nepali people",
+            "textNe": "नेपाली जनता"
+          },
+          {
+            "textEn": "The Nepal Army",
+            "textNe": "नेपाली सेना"
+          },
+          {
+            "textEn": "The Federal Parliament",
+            "textNe": "संघीय संसद"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "Nepal's sovereignty and state authority rest with the Nepali people.",
+        "explanationNe": "नेपालको सार्वभौमसत्ता र राजकीयसत्ता नेपाली जनतामा निहित छ।"
+      },
+      {
+        "id": 1136,
+        "questionEn": "Once elected, for how many years does the President of Nepal serve?",
+        "questionNe": "निर्वाचित भएपछि नेपालका राष्ट्रपति कति वर्ष पदमा रहन्छन्?",
+        "options": [
+          {
+            "textEn": "5 years",
+            "textNe": "५ वर्ष"
+          },
+          {
+            "textEn": "3 years",
+            "textNe": "३ वर्ष"
+          },
+          {
+            "textEn": "9 years",
+            "textNe": "९ वर्ष"
+          },
+          {
+            "textEn": "For life",
+            "textNe": "आजीवन"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The President's term is five years from the date of election.",
+        "explanationNe": "राष्ट्रपतिको पदावधि निर्वाचित भएको मितिले पाँच वर्षको हुन्छ।"
+      },
+      {
+        "id": 1137,
+        "questionEn": "If there is a dispute about what the Constitution means, which body has the final word?",
+        "questionNe": "संविधानको अर्थबारे विवाद भएमा अन्तिम निर्णय कसको हुन्छ?",
+        "options": [
+          {
+            "textEn": "The Prime Minister",
+            "textNe": "प्रधानमन्त्री"
+          },
+          {
+            "textEn": "The National Assembly",
+            "textNe": "राष्ट्रिय सभा"
+          },
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          },
+          {
+            "textEn": "The Provincial Head",
+            "textNe": "प्रदेश प्रमुख"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "The Supreme Court has the final authority to interpret the Constitution and laws.",
+        "explanationNe": "संविधान र कानूनको व्याख्या गर्ने अन्तिम अधिकार सर्वोच्च अदालतलाई छ।"
+      },
+      {
+        "id": 1138,
+        "questionEn": "Is a 22-year-old citizen old enough to become a member of the House of Representatives?",
+        "questionNe": "२२ वर्षको नागरिक प्रतिनिधि सभाको सदस्य हुन उमेरले योग्य हुन्छ?",
+        "options": [
+          {
+            "textEn": "Yes, the minimum age is 18",
+            "textNe": "हुन्छ, न्यूनतम उमेर १८ वर्ष हो"
+          },
+          {
+            "textEn": "No, the minimum age is 25",
+            "textNe": "हुँदैन, न्यूनतम उमेर २५ वर्ष हो"
+          },
+          {
+            "textEn": "Yes, there is no age limit",
+            "textNe": "हुन्छ, उमेरको कुनै सीमा छैन"
+          },
+          {
+            "textEn": "No, the minimum age is 45",
+            "textNe": "हुँदैन, न्यूनतम उमेर ४५ वर्ष हो"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "A member of the House of Representatives must have completed 25 years of age.",
+        "explanationNe": "प्रतिनिधि सभाको सदस्य हुन पच्चीस वर्ष उमेर पूरा भएको हुनुपर्छ।"
+      },
+      {
+        "id": 1139,
+        "questionEn": "When the President and Vice-President are elected, what must they represent?",
+        "questionNe": "राष्ट्रपति र उपराष्ट्रपतिको निर्वाचन गर्दा उनीहरूले केको प्रतिनिधित्व गर्नुपर्छ?",
+        "options": [
+          {
+            "textEn": "The same political party",
+            "textNe": "एउटै राजनीतिक दल"
+          },
+          {
+            "textEn": "Different sexes or communities",
+            "textNe": "फरक फरक लिंग वा समुदाय"
+          },
+          {
+            "textEn": "The two largest provinces",
+            "textNe": "दुई ठूला प्रदेश"
+          },
+          {
+            "textEn": "The Army and the Police",
+            "textNe": "सेना र प्रहरी"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The President and Vice-President must be elected so that they represent different sexes or communities.",
+        "explanationNe": "राष्ट्रपति र उपराष्ट्रपतिको निर्वाचन फरक फरक लिंग वा समुदायको प्रतिनिधित्व हुने गरी गर्नुपर्छ।"
+      }
+    ]
+  },
+  "2026-12-20": {
+    "id": "2026-12-20",
+    "title": "Challenge #295",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1140,
+        "questionEn": "Through which body was the Constitution of Nepal passed and issued?",
+        "questionNe": "नेपालको संविधान कुन निकायबाट पारित गरी जारी गरियो?",
+        "options": [
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          },
+          {
+            "textEn": "The Council of Ministers",
+            "textNe": "मन्त्रिपरिषद्"
+          },
+          {
+            "textEn": "The Constituent Assembly",
+            "textNe": "संविधान सभा"
+          },
+          {
+            "textEn": "The National Assembly",
+            "textNe": "राष्ट्रिय सभा"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "The Preamble says the people of Nepal passed and issued this Constitution through the Constituent Assembly.",
+        "explanationNe": "प्रस्तावनामा नेपाली जनताले संविधान सभाबाट पारित गरी यो संविधान जारी गरेको उल्लेख छ।"
+      },
+      {
+        "id": 1141,
+        "questionEn": "Which system of governance does the Preamble name for fulfilling the aspirations for peace and prosperity?",
+        "questionNe": "शान्ति र समृद्धिको आकांक्षा पूरा गर्न प्रस्तावनाले कुन शासन व्यवस्थाको उल्लेख गरेको छ?",
+        "options": [
+          {
+            "textEn": "Federal democratic republican",
+            "textNe": "संघीय लोकतान्त्रिक गणतन्त्रात्मक"
+          },
+          {
+            "textEn": "Constitutional monarchy",
+            "textNe": "संवैधानिक राजतन्त्र"
+          },
+          {
+            "textEn": "Unitary one-party",
+            "textNe": "एकात्मक एकदलीय"
+          },
+          {
+            "textEn": "Military government",
+            "textNe": "सैनिक शासन"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The Preamble aims for peace, good governance, development and prosperity through a federal democratic republican system.",
+        "explanationNe": "प्रस्तावनाले संघीय लोकतान्त्रिक गणतन्त्रात्मक शासन व्यवस्थामार्फत दिगो शान्ति, सुशासन, विकास र समृद्धिको आकांक्षा राखेको छ।"
+      },
+      {
+        "id": 1142,
+        "questionEn": "Under the Constitution, which group collectively forms the nation?",
+        "questionNe": "संविधान अनुसार समष्टिमा नेपाली राष्ट्र कसलाई भनिन्छ?",
+        "options": [
+          {
+            "textEn": "Only government employees",
+            "textNe": "सरकारी कर्मचारी मात्र"
+          },
+          {
+            "textEn": "All Nepali people, united by a bond of unity",
+            "textNe": "एकताको सूत्रमा आबद्ध सबै नेपाली जनता"
+          },
+          {
+            "textEn": "Only people living in Kathmandu",
+            "textNe": "काठमाडौंमा बस्ने मात्र"
+          },
+          {
+            "textEn": "Only members of political parties",
+            "textNe": "राजनीतिक दलका सदस्य मात्र"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "All Nepali people, in all their diversity and united by common aspirations, together make up the nation.",
+        "explanationNe": "बहुजातीय, बहुभाषिक, बहुधार्मिक र बहुसांस्कृतिक विविधतासहित एकताको सूत्रमा आबद्ध सबै नेपाली जनता समष्टिमा राष्ट्र हो।"
+      },
+      {
+        "id": 1143,
+        "questionEn": "Which of these is named as a basic element of Nepal's national interest?",
+        "questionNe": "यीमध्ये कुन विषयलाई नेपालको राष्ट्रिय हितको आधारभूत विषय भनिएको छ?",
+        "options": [
+          {
+            "textEn": "Border security",
+            "textNe": "सीमानाको सुरक्षा"
+          },
+          {
+            "textEn": "Winning international sports events",
+            "textNe": "अन्तर्राष्ट्रिय खेलकुद जित्नु"
+          },
+          {
+            "textEn": "Increasing imports",
+            "textNe": "आयात बढाउनु"
+          },
+          {
+            "textEn": "Having a single state religion",
+            "textNe": "एउटै राजकीय धर्म हुनु"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "Border security, along with freedom, sovereignty, territorial integrity and economic prosperity, is a basic element of Nepal's national interest.",
+        "explanationNe": "स्वतन्त्रता, सार्वभौमसत्ता, भौगोलिक अखण्डता र आर्थिक समृद्धिसँगै सीमानाको सुरक्षा पनि नेपालको राष्ट्रिय हितको आधारभूत विषय हो।"
+      },
+      {
+        "id": 1144,
+        "questionEn": "In the Constitution's schedule of provinces, which district is listed in Karnali Province?",
+        "questionNe": "संविधानको अनुसूचीमा कर्णाली प्रदेशमा रहने भनी सूचीकृत जिल्ला कुन हो?",
+        "options": [
+          {
+            "textEn": "Jhapa",
+            "textNe": "झापा"
+          },
+          {
+            "textEn": "Kaski",
+            "textNe": "कास्की"
+          },
+          {
+            "textEn": "Jumla",
+            "textNe": "जुम्ला"
+          },
+          {
+            "textEn": "Bara",
+            "textNe": "बारा"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "Karnali Province (Province No. 6 in the schedule) includes Jumla, along with Surkhet, Dolpa, Humla and others.",
+        "explanationNe": "अनुसूचीमा प्रदेश नं. ६ (कर्णाली प्रदेश) मा जुम्ला, सुर्खेत, डोल्पा, हुम्ला लगायतका जिल्ला छन्।"
+      }
+    ]
+  },
+  "2026-12-21": {
+    "id": "2026-12-21",
+    "title": "Challenge #296",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1145,
+        "questionEn": "Under the right to language and culture, who has the right to use their own language?",
+        "questionNe": "भाषा तथा संस्कृतिको हक अनुसार आफ्नो भाषा प्रयोग गर्ने हक कसलाई छ?",
+        "options": [
+          {
+            "textEn": "Every person and community",
+            "textNe": "प्रत्येक व्यक्ति र समुदाय"
+          },
+          {
+            "textEn": "Only government officials",
+            "textNe": "सरकारी पदाधिकारीलाई मात्र"
+          },
+          {
+            "textEn": "Only teachers and students",
+            "textNe": "शिक्षक र विद्यार्थीलाई मात्र"
+          },
+          {
+            "textEn": "Only people living in Kathmandu",
+            "textNe": "काठमाडौंमा बस्नेलाई मात्र"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The Constitution gives every person and every community the right to use their own language.",
+        "explanationNe": "संविधानले प्रत्येक व्यक्ति र समुदायलाई आफ्नो भाषा प्रयोग गर्ने हक दिएको छ।"
+      },
+      {
+        "id": 1146,
+        "questionEn": "Under the rights of the child, every child has the right to what, along with their identity?",
+        "questionNe": "बालबालिकाको हक अनुसार प्रत्येक बालबालिकालाई आफ्नो पहिचान सहित केको हक हुन्छ?",
+        "options": [
+          {
+            "textEn": "A passport",
+            "textNe": "राहदानी"
+          },
+          {
+            "textEn": "A bank loan",
+            "textNe": "बैंक ऋण"
+          },
+          {
+            "textEn": "A name and birth registration",
+            "textNe": "नामकरण र जन्मदर्ता"
+          },
+          {
+            "textEn": "A driving licence",
+            "textNe": "सवारी चालक अनुमतिपत्र"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "Every child has the right to a name and to birth registration along with their identity.",
+        "explanationNe": "प्रत्येक बालबालिकालाई आफ्नो पहिचान सहित नामकरण र जन्मदर्ताको हक हुन्छ।"
+      },
+      {
+        "id": 1147,
+        "questionEn": "Which fundamental right protects a person's home, documents, data and letters?",
+        "questionNe": "कुनै व्यक्तिको आवास, लिखत, तथ्यांक र पत्राचारको सुरक्षा कुन मौलिक हकले गर्छ?",
+        "options": [
+          {
+            "textEn": "Right to food",
+            "textNe": "खाद्य सम्बन्धी हक"
+          },
+          {
+            "textEn": "Right to privacy",
+            "textNe": "गोपनीयताको हक"
+          },
+          {
+            "textEn": "Right to employment",
+            "textNe": "रोजगारीको हक"
+          },
+          {
+            "textEn": "Right against exile",
+            "textNe": "देश निकाला विरुद्धको हक"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The right to privacy makes a person's body, home, property, documents, data, letters and character inviolable, except as provided by law.",
+        "explanationNe": "गोपनीयताको हकले व्यक्तिको जीउ, आवास, सम्पत्ति, लिखत, तथ्यांक, पत्राचार र चरित्रको गोपनीयता कानून बमोजिम बाहेक अनतिक्रम्य बनाउँछ।"
+      },
+      {
+        "id": 1148,
+        "questionEn": "When a person is held in preventive detention, who must be informed immediately about their situation?",
+        "questionNe": "निवारक नजरबन्दमा राखिएको व्यक्तिको स्थितिबारे कसलाई तत्काल जानकारी दिनु पर्छ?",
+        "options": [
+          {
+            "textEn": "The person's family members or close relatives",
+            "textNe": "निजको परिवारका सदस्य वा नजिकको नातेदार"
+          },
+          {
+            "textEn": "The President",
+            "textNe": "राष्ट्रपति"
+          },
+          {
+            "textEn": "The person's employer",
+            "textNe": "निजको रोजगारदाता"
+          },
+          {
+            "textEn": "A foreign embassy",
+            "textNe": "कुनै विदेशी दूतावास"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The family members or close relatives of a person in preventive detention must be told about their situation immediately.",
+        "explanationNe": "निवारक नजरबन्दमा रहेका व्यक्तिको स्थितिबारे निजको परिवारका सदस्य वा नजिकको नातेदारलाई तत्काल जानकारी दिनु पर्छ।"
+      },
+      {
+        "id": 1149,
+        "questionEn": "Under the rights of Dalit, what must the State provide once to landless Dalits, in accordance with law?",
+        "questionNe": "दलितको हक अनुसार राज्यले भूमिहीन दलितलाई कानून बमोजिम एक पटक के उपलब्ध गराउनु पर्छ?",
+        "options": [
+          {
+            "textEn": "A foreign scholarship",
+            "textNe": "विदेशी छात्रवृत्ति"
+          },
+          {
+            "textEn": "A vehicle",
+            "textNe": "सवारी साधन"
+          },
+          {
+            "textEn": "A seat in Parliament",
+            "textNe": "संसदमा सिट"
+          },
+          {
+            "textEn": "Land",
+            "textNe": "जमीन"
+          }
+        ],
+        "correctAnswerIndex": 3,
+        "explanationEn": "The State must provide land once to landless Dalits, in accordance with law.",
+        "explanationNe": "राज्यले भूमिहीन दलितलाई कानून बमोजिम एक पटक जमीन उपलब्ध गराउनु पर्छ।"
+      }
+    ]
+  },
+  "2026-12-22": {
+    "id": "2026-12-22",
+    "title": "Challenge #297",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1150,
+        "questionEn": "The Constitution makes which office holder the head of state of Nepal?",
+        "questionNe": "संविधान अनुसार नेपालको राष्ट्राध्यक्ष कुन पदाधिकारी हुन्छन्?",
+        "options": [
+          {
+            "textEn": "The Prime Minister",
+            "textNe": "प्रधानमन्त्री"
+          },
+          {
+            "textEn": "The President",
+            "textNe": "राष्ट्रपति"
+          },
+          {
+            "textEn": "The Chief Justice",
+            "textNe": "प्रधान न्यायाधीश"
+          },
+          {
+            "textEn": "The Speaker",
+            "textNe": "सभामुख"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The President is the head of state of Nepal.",
+        "explanationNe": "राष्ट्रपति नेपालको राष्ट्राध्यक्ष हुन्।"
+      },
+      {
+        "id": 1151,
+        "questionEn": "A newly appointed Minister takes the oath of office and secrecy in front of whom?",
+        "questionNe": "नयाँ नियुक्त मन्त्रीले पद तथा गोपनीयताको शपथ कसको सामु लिन्छन्?",
+        "options": [
+          {
+            "textEn": "The Chief Justice",
+            "textNe": "प्रधान न्यायाधीश"
+          },
+          {
+            "textEn": "The Speaker",
+            "textNe": "सभामुख"
+          },
+          {
+            "textEn": "The President",
+            "textNe": "राष्ट्रपति"
+          },
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "The Prime Minister, Deputy Prime Minister and Ministers take their oath of office and secrecy before the President.",
+        "explanationNe": "प्रधानमन्त्री, उपप्रधानमन्त्री र मन्त्रीले राष्ट्रपति समक्ष पद तथा गोपनीयताको शपथ लिन्छन्।"
+      },
+      {
+        "id": 1152,
+        "questionEn": "To whom does a Minister submit a written resignation?",
+        "questionNe": "मन्त्रीले लिखित राजीनामा कसका समक्ष दिन्छन्?",
+        "options": [
+          {
+            "textEn": "The Prime Minister",
+            "textNe": "प्रधानमन्त्री"
+          },
+          {
+            "textEn": "The Chief Justice",
+            "textNe": "प्रधान न्यायाधीश"
+          },
+          {
+            "textEn": "The Auditor General",
+            "textNe": "महालेखा परीक्षक"
+          },
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "A Minister's office becomes vacant when they resign in writing to the Prime Minister.",
+        "explanationNe": "मन्त्रीले प्रधानमन्त्री समक्ष लिखित राजीनामा दिएमा निजको पद रिक्त हुन्छ।"
+      },
+      {
+        "id": 1153,
+        "questionEn": "At most how many times can the same person be elected President?",
+        "questionNe": "एउटै व्यक्ति बढीमा कति पटक राष्ट्रपतिमा निर्वाचित हुन सक्छ?",
+        "options": [
+          {
+            "textEn": "Once",
+            "textNe": "एक पटक"
+          },
+          {
+            "textEn": "Five times",
+            "textNe": "पाँच पटक"
+          },
+          {
+            "textEn": "Twice",
+            "textNe": "दुई पटक"
+          },
+          {
+            "textEn": "There is no limit",
+            "textNe": "कुनै सीमा छैन"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "A person who has been elected President twice cannot be a candidate for President again.",
+        "explanationNe": "दुई पटक राष्ट्रपति निर्वाचित भइसकेको व्यक्ति फेरि राष्ट्रपतिको उम्मेदवार हुन सक्दैन।"
+      },
+      {
+        "id": 1154,
+        "questionEn": "If the President wants to resign, to whom is the written resignation submitted?",
+        "questionNe": "राष्ट्रपतिले राजीनामा दिनुपरेमा लिखित राजीनामा कसका समक्ष दिन्छन्?",
+        "options": [
+          {
+            "textEn": "The Prime Minister",
+            "textNe": "प्रधानमन्त्री"
+          },
+          {
+            "textEn": "The Chief Justice",
+            "textNe": "प्रधान न्यायाधीश"
+          },
+          {
+            "textEn": "The Speaker",
+            "textNe": "सभामुख"
+          },
+          {
+            "textEn": "The Vice-President",
+            "textNe": "उपराष्ट्रपति"
+          }
+        ],
+        "correctAnswerIndex": 3,
+        "explanationEn": "The President's office becomes vacant when the President resigns in writing to the Vice-President.",
+        "explanationNe": "राष्ट्रपतिले उपराष्ट्रपति समक्ष लिखित राजीनामा दिएमा राष्ट्रपतिको पद रिक्त हुन्छ।"
+      }
+    ]
+  },
+  "2026-12-23": {
+    "id": "2026-12-23",
+    "title": "Challenge #298",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1155,
+        "questionEn": "At what age does a Nepali citizen get the right to vote?",
+        "questionNe": "नेपाली नागरिकले कति वर्ष उमेर पूरा भएपछि मतदान गर्ने अधिकार पाउँछ?",
+        "options": [
+          {
+            "textEn": "16",
+            "textNe": "१६"
+          },
+          {
+            "textEn": "18",
+            "textNe": "१८"
+          },
+          {
+            "textEn": "21",
+            "textNe": "२१"
+          },
+          {
+            "textEn": "25",
+            "textNe": "२५"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "Every Nepali citizen who has completed 18 years of age has the right to vote.",
+        "explanationNe": "अठार वर्ष उमेर पूरा भएको प्रत्येक नेपाली नागरिकलाई मतदान गर्ने अधिकार हुन्छ।"
+      },
+      {
+        "id": 1156,
+        "questionEn": "The Constitution calls which body of the Federal Parliament a permanent House?",
+        "questionNe": "संविधानले संघीय संसदको कुन सदनलाई स्थायी सदन भनेको छ?",
+        "options": [
+          {
+            "textEn": "The National Assembly",
+            "textNe": "राष्ट्रिय सभा"
+          },
+          {
+            "textEn": "The House of Representatives",
+            "textNe": "प्रतिनिधि सभा"
+          },
+          {
+            "textEn": "The Provincial Assembly",
+            "textNe": "प्रदेश सभा"
+          },
+          {
+            "textEn": "The Village Assembly",
+            "textNe": "गाउँ सभा"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The National Assembly is a permanent House; it is never dissolved as a whole.",
+        "explanationNe": "राष्ट्रिय सभा एक स्थायी सदन हो।"
+      },
+      {
+        "id": 1157,
+        "questionEn": "How do voters elect members of the House of Representatives?",
+        "questionNe": "प्रतिनिधि सभाका सदस्यको निर्वाचन कसरी हुन्छ?",
+        "options": [
+          {
+            "textEn": "By show of hands",
+            "textNe": "हात उठाएर"
+          },
+          {
+            "textEn": "By lottery",
+            "textNe": "गोला प्रथाबाट"
+          },
+          {
+            "textEn": "By secret ballot",
+            "textNe": "गोप्य मतदानद्वारा"
+          },
+          {
+            "textEn": "By appointment of the President",
+            "textNe": "राष्ट्रपतिको नियुक्तिबाट"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "Members of the House of Representatives are elected by secret ballot.",
+        "explanationNe": "प्रतिनिधि सभाका सदस्यको निर्वाचन गोप्य मतदानद्वारा हुन्छ।"
+      },
+      {
+        "id": 1158,
+        "questionEn": "How many House of Representatives members are elected by the first-past-the-post system?",
+        "questionNe": "पहिलो हुने निर्वाचित हुने निर्वाचन प्रणालीबाट प्रतिनिधि सभाका कति सदस्य निर्वाचित हुन्छन्?",
+        "options": [
+          {
+            "textEn": "75",
+            "textNe": "७५"
+          },
+          {
+            "textEn": "240",
+            "textNe": "२४०"
+          },
+          {
+            "textEn": "300",
+            "textNe": "३००"
+          },
+          {
+            "textEn": "165",
+            "textNe": "१६५"
+          }
+        ],
+        "correctAnswerIndex": 3,
+        "explanationEn": "Nepal has 165 constituencies, and one member is elected from each by first-past-the-post.",
+        "explanationNe": "नेपालमा १६५ निर्वाचन क्षेत्र छन् र प्रत्येकबाट पहिलो हुने निर्वाचित हुने प्रणालीबाट एक जना सदस्य निर्वाचित हुन्छन्।"
+      },
+      {
+        "id": 1159,
+        "questionEn": "Counting elected and nominated members, what is the size of the National Assembly?",
+        "questionNe": "निर्वाचित र मनोनीत गरी राष्ट्रिय सभाको सदस्य संख्या कति हुन्छ?",
+        "options": [
+          {
+            "textEn": "30",
+            "textNe": "३०"
+          },
+          {
+            "textEn": "59",
+            "textNe": "५९"
+          },
+          {
+            "textEn": "100",
+            "textNe": "१००"
+          },
+          {
+            "textEn": "151",
+            "textNe": "१५१"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The National Assembly has 59 members: 56 elected from the provinces and 3 nominated by the President.",
+        "explanationNe": "राष्ट्रिय सभामा ५९ सदस्य रहन्छन्: प्रदेशबाट निर्वाचित ५६ र राष्ट्रपतिबाट मनोनीत ३।"
+      }
+    ]
+  },
+  "2026-12-24": {
+    "id": "2026-12-24",
+    "title": "Challenge #299",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1160,
+        "questionEn": "Who must obey the orders and decisions that courts make in lawsuits?",
+        "questionNe": "मुद्दा मामिलामा अदालतले दिएको आदेश वा निर्णयको पालन कसले गर्नु पर्छ?",
+        "options": [
+          {
+            "textEn": "Only judges",
+            "textNe": "न्यायाधीशले मात्र"
+          },
+          {
+            "textEn": "Only government employees",
+            "textNe": "सरकारी कर्मचारीले मात्र"
+          },
+          {
+            "textEn": "Everyone",
+            "textNe": "सबैले"
+          },
+          {
+            "textEn": "Only the person who lost the case",
+            "textNe": "मुद्दा हार्ने व्यक्तिले मात्र"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "Everyone must obey the orders and decisions courts make in lawsuits.",
+        "explanationNe": "मुद्दा मामिलाको रोहमा अदालतले दिएको आदेश वा निर्णयको पालन सबैले गर्नु पर्छ।"
+      },
+      {
+        "id": 1161,
+        "questionEn": "Which body prepares the voters' list for elections?",
+        "questionNe": "निर्वाचनका लागि मतदाताको नामावली कसले तयार गर्छ?",
+        "options": [
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          },
+          {
+            "textEn": "The Public Service Commission",
+            "textNe": "लोक सेवा आयोग"
+          },
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          },
+          {
+            "textEn": "The Auditor General",
+            "textNe": "महालेखा परीक्षक"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The Election Commission runs national, provincial and local elections and prepares the voters' list.",
+        "explanationNe": "निर्वाचन आयोगले संघ, प्रदेश र स्थानीय तहका निर्वाचन सञ्चालन गर्छ र मतदाताको नामावली तयार गर्छ।"
+      },
+      {
+        "id": 1162,
+        "questionEn": "Which constitutional commission investigates abuse of authority through corruption by public office holders?",
+        "questionNe": "सार्वजनिक पद धारण गरेको व्यक्तिले भ्रष्टाचार गरी अख्तियारको दुरुपयोग गरेमा कुन संवैधानिक आयोगले अनुसन्धान गर्छ?",
+        "options": [
+          {
+            "textEn": "The National Women Commission",
+            "textNe": "राष्ट्रिय महिला आयोग"
+          },
+          {
+            "textEn": "The Commission for the Investigation of Abuse of Authority",
+            "textNe": "अख्तियार दुरुपयोग अनुसन्धान आयोग"
+          },
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          },
+          {
+            "textEn": "The Madhesi Commission",
+            "textNe": "मधेशी आयोग"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The Commission for the Investigation of Abuse of Authority (CIAA) investigates corruption by people holding public office.",
+        "explanationNe": "सार्वजनिक पद धारण गरेका व्यक्तिको भ्रष्टाचारको अनुसन्धान अख्तियार दुरुपयोग अनुसन्धान आयोगले गर्छ।"
+      },
+      {
+        "id": 1163,
+        "questionEn": "When the office of Chief Justice is vacant, who acts as Chief Justice?",
+        "questionNe": "प्रधान न्यायाधीशको पद रिक्त भएमा कायममुकायम प्रधान न्यायाधीश भई को काम गर्छ?",
+        "options": [
+          {
+            "textEn": "The Attorney General",
+            "textNe": "महान्यायाधिवक्ता"
+          },
+          {
+            "textEn": "The Minister for Law and Justice",
+            "textNe": "कानून तथा न्याय मन्त्री"
+          },
+          {
+            "textEn": "The senior-most judge of the Supreme Court",
+            "textNe": "सर्वोच्च अदालतको वरिष्ठतम न्यायाधीश"
+          },
+          {
+            "textEn": "The President",
+            "textNe": "राष्ट्रपति"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "If the Chief Justice's office is vacant or the Chief Justice is unable to work, the senior-most Supreme Court judge acts as Chief Justice.",
+        "explanationNe": "प्रधान न्यायाधीशको पद रिक्त भएमा वा प्रधान न्यायाधीश काम गर्न असमर्थ भएमा सर्वोच्च अदालतको वरिष्ठतम न्यायाधीशले कायममुकायम प्रधान न्यायाधीश भई काम गर्छन्।"
+      },
+      {
+        "id": 1164,
+        "questionEn": "The President appoints the Chief Justice on whose recommendation?",
+        "questionNe": "राष्ट्रपतिले प्रधान न्यायाधीशको नियुक्ति कसको सिफारिसमा गर्छन्?",
+        "options": [
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          },
+          {
+            "textEn": "The Provincial Assembly",
+            "textNe": "प्रदेश सभा"
+          },
+          {
+            "textEn": "The Public Service Commission",
+            "textNe": "लोक सेवा आयोग"
+          },
+          {
+            "textEn": "The Constitutional Council",
+            "textNe": "संवैधानिक परिषद"
+          }
+        ],
+        "correctAnswerIndex": 3,
+        "explanationEn": "The President appoints the Chief Justice on the recommendation of the Constitutional Council.",
+        "explanationNe": "राष्ट्रपतिले संवैधानिक परिषदको सिफारिसमा प्रधान न्यायाधीशको नियुक्ति गर्छन्।"
+      }
+    ]
+  },
+  "2026-12-25": {
+    "id": "2026-12-25",
+    "title": "Challenge #300",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1165,
+        "questionEn": "How many levels (tiers) does the basic structure of the State of Nepal have?",
+        "questionNe": "नेपाल राज्यको मूल संरचना कति तहको छ?",
+        "options": [
+          {
+            "textEn": "Three: federation, province and local level",
+            "textNe": "तीन: संघ, प्रदेश र स्थानीय तह"
+          },
+          {
+            "textEn": "One: only the federation",
+            "textNe": "एक: संघ मात्र"
+          },
+          {
+            "textEn": "Two: federation and district",
+            "textNe": "दुई: संघ र जिल्ला"
+          },
+          {
+            "textEn": "Five",
+            "textNe": "पाँच"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "Nepal's state structure has three levels: federation, province and local level.",
+        "explanationNe": "नेपालको मूल संरचना संघ, प्रदेश र स्थानीय तह गरी तीन तहको छ।"
+      },
+      {
+        "id": 1166,
+        "questionEn": "Which office holder appoints the majority party leader of a Provincial Assembly as Chief Minister?",
+        "questionNe": "प्रदेश सभामा बहुमत प्राप्त संसदीय दलको नेतालाई मुख्यमन्त्रीमा कसले नियुक्त गर्छ?",
+        "options": [
+          {
+            "textEn": "The Prime Minister",
+            "textNe": "प्रधानमन्त्री"
+          },
+          {
+            "textEn": "The Provincial Head",
+            "textNe": "प्रदेश प्रमुख"
+          },
+          {
+            "textEn": "The Chief Justice",
+            "textNe": "प्रधान न्यायाधीश"
+          },
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The Provincial Head appoints the leader of the majority parliamentary party in the Provincial Assembly as Chief Minister.",
+        "explanationNe": "प्रदेश प्रमुखले प्रदेश सभामा बहुमत प्राप्त संसदीय दलको नेतालाई मुख्यमन्त्री नियुक्त गर्छन्।"
+      },
+      {
+        "id": 1167,
+        "questionEn": "What lawmaking body does every rural municipality (gaunpalika) have?",
+        "questionNe": "प्रत्येक गाउँपालिकामा कुन व्यवस्थापिकीय निकाय रहन्छ?",
+        "options": [
+          {
+            "textEn": "A National Assembly",
+            "textNe": "राष्ट्रिय सभा"
+          },
+          {
+            "textEn": "A High Court",
+            "textNe": "उच्च अदालत"
+          },
+          {
+            "textEn": "A Village Assembly",
+            "textNe": "गाउँ सभा"
+          },
+          {
+            "textEn": "A Provincial Assembly",
+            "textNe": "प्रदेश सभा"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "Every rural municipality has a Village Assembly, which holds its legislative power.",
+        "explanationNe": "प्रत्येक गाउँपालिकामा एक गाउँ सभा रहन्छ, जसमा व्यवस्थापिकीय अधिकार निहित हुन्छ।"
+      },
+      {
+        "id": 1168,
+        "questionEn": "In a municipality (nagarpalika), in which body is executive power vested?",
+        "questionNe": "नगरपालिकाको कार्यकारिणी अधिकार कसमा निहित रहन्छ?",
+        "options": [
+          {
+            "textEn": "The District Coordination Committee",
+            "textNe": "जिल्ला समन्वय समिति"
+          },
+          {
+            "textEn": "The Municipal Executive",
+            "textNe": "नगर कार्यपालिका"
+          },
+          {
+            "textEn": "The Provincial Council of Ministers",
+            "textNe": "प्रदेश मन्त्रिपरिषद्"
+          },
+          {
+            "textEn": "The Chief District Officer",
+            "textNe": "प्रमुख जिल्ला अधिकारी"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The executive power of the local level is vested in the Village Executive or the Municipal Executive.",
+        "explanationNe": "स्थानीय तहको कार्यकारिणी अधिकार गाउँ कार्यपालिका वा नगर कार्यपालिकामा निहित रहन्छ।"
+      },
+      {
+        "id": 1169,
+        "questionEn": "Which level holds power over a matter not listed for any level in the Constitution (residual powers)?",
+        "questionNe": "संविधानमा कुनै तहको सूचीमा उल्लेख नभएको विषय (अवशिष्ट अधिकार) मा कसको अधिकार हुन्छ?",
+        "options": [
+          {
+            "textEn": "The local level",
+            "textNe": "स्थानीय तह"
+          },
+          {
+            "textEn": "The Province",
+            "textNe": "प्रदेश"
+          },
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          },
+          {
+            "textEn": "The Federation",
+            "textNe": "संघ"
+          }
+        ],
+        "correctAnswerIndex": 3,
+        "explanationEn": "Residual powers, on matters not given to any level, belong to the Federation.",
+        "explanationNe": "कुनै तहलाई नतोकिएको विषयमा अवशिष्ट अधिकार संघको हुन्छ।"
+      }
+    ]
+  },
+  "2026-12-26": {
+    "id": "2026-12-26",
+    "title": "Challenge #301",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1170,
+        "questionEn": "Besides being head of state, what does the Constitution say the President shall promote?",
+        "questionNe": "राष्ट्राध्यक्ष हुनुका साथै संविधान अनुसार राष्ट्रपतिले केको प्रवर्धन गर्छन्?",
+        "options": [
+          {
+            "textEn": "Nepal's national unity",
+            "textNe": "नेपालको राष्ट्रिय एकता"
+          },
+          {
+            "textEn": "A single political party",
+            "textNe": "एउटा राजनीतिक दल"
+          },
+          {
+            "textEn": "Foreign companies",
+            "textNe": "विदेशी कम्पनी"
+          },
+          {
+            "textEn": "Their own business",
+            "textNe": "आफ्नो व्यवसाय"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The President promotes the national unity of Nepal.",
+        "explanationNe": "राष्ट्रपतिले नेपालको राष्ट्रिय एकताको प्रवर्धन गर्छन्।"
+      },
+      {
+        "id": 1171,
+        "questionEn": "Which of these is part of the local level under the Constitution?",
+        "questionNe": "संविधान अनुसार यीमध्ये कुन स्थानीय तह अन्तर्गत पर्छ?",
+        "options": [
+          {
+            "textEn": "The National Assembly",
+            "textNe": "राष्ट्रिय सभा"
+          },
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          },
+          {
+            "textEn": "Municipality",
+            "textNe": "नगरपालिका"
+          },
+          {
+            "textEn": "The Council of Ministers",
+            "textNe": "मन्त्रिपरिषद्"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "The local level is made up of rural municipalities, municipalities and district assemblies.",
+        "explanationNe": "स्थानीय तह अन्तर्गत गाउँपालिका, नगरपालिका र जिल्ला सभा रहन्छन्।"
+      },
+      {
+        "id": 1172,
+        "questionEn": "Up to what level is education free for every citizen from the State?",
+        "questionNe": "प्रत्येक नागरिकलाई राज्यबाट कुन तहसम्मको शिक्षा निःशुल्क पाउने हक छ?",
+        "options": [
+          {
+            "textEn": "Up to secondary level",
+            "textNe": "माध्यमिक तहसम्म"
+          },
+          {
+            "textEn": "Only up to grade 1",
+            "textNe": "कक्षा १ सम्म मात्र"
+          },
+          {
+            "textEn": "No education is free",
+            "textNe": "कुनै पनि शिक्षा निःशुल्क छैन"
+          },
+          {
+            "textEn": "Only foreign study",
+            "textNe": "विदेशी अध्ययन मात्र"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The Constitution makes basic education compulsory and free, and education free up to secondary level.",
+        "explanationNe": "संविधानले आधारभूत तहसम्मको शिक्षा अनिवार्य र निःशुल्क तथा माध्यमिक तहसम्मको शिक्षा निःशुल्क बनाएको छ।"
+      },
+      {
+        "id": 1173,
+        "questionEn": "How many National Assembly members does the President nominate on the Government's recommendation?",
+        "questionNe": "नेपाल सरकारको सिफारिसमा राष्ट्रपतिले राष्ट्रिय सभामा कति जना सदस्य मनोनीत गर्छन्?",
+        "options": [
+          {
+            "textEn": "15",
+            "textNe": "१५"
+          },
+          {
+            "textEn": "30",
+            "textNe": "३०"
+          },
+          {
+            "textEn": "3",
+            "textNe": "३"
+          },
+          {
+            "textEn": "50",
+            "textNe": "५०"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "The President nominates 3 National Assembly members, including at least one woman, on the Government's recommendation.",
+        "explanationNe": "नेपाल सरकारको सिफारिसमा राष्ट्रपतिले कम्तीमा एक जना महिला सहित ३ जना राष्ट्रिय सभा सदस्य मनोनीत गर्छन्।"
+      },
+      {
+        "id": 1174,
+        "questionEn": "If the Prime Minister dies, who acts as Prime Minister until a new one is appointed?",
+        "questionNe": "प्रधानमन्त्रीको मृत्यु भएमा अर्को प्रधानमन्त्री नियुक्त नभएसम्म प्रधानमन्त्रीको रूपमा को कार्य सञ्चालन गर्छन्?",
+        "options": [
+          {
+            "textEn": "The Chief Justice",
+            "textNe": "प्रधान न्यायाधीश"
+          },
+          {
+            "textEn": "The Speaker",
+            "textNe": "सभामुख"
+          },
+          {
+            "textEn": "The Chief Election Commissioner",
+            "textNe": "प्रमुख निर्वाचन आयुक्त"
+          },
+          {
+            "textEn": "The senior-most Minister",
+            "textNe": "वरिष्ठतम मन्त्री"
+          }
+        ],
+        "correctAnswerIndex": 3,
+        "explanationEn": "If the Prime Minister dies, the senior-most Minister acts as Prime Minister until a new one is appointed.",
+        "explanationNe": "प्रधानमन्त्रीको मृत्यु भएमा अर्को प्रधानमन्त्री नियुक्त नभएसम्म वरिष्ठतम मन्त्रीले प्रधानमन्त्रीको रूपमा कार्य सञ्चालन गर्छन्।"
+      }
+    ]
+  },
+  "2026-12-27": {
+    "id": "2026-12-27",
+    "title": "Challenge #302",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1175,
+        "questionEn": "The Constitution names which bird as the national bird of Nepal?",
+        "questionNe": "संविधानले कुन चरालाई नेपालको राष्ट्रिय पक्षी तोकेको छ?",
+        "options": [
+          {
+            "textEn": "Peacock",
+            "textNe": "मयूर"
+          },
+          {
+            "textEn": "Danphe (Himalayan monal)",
+            "textNe": "डाँफे"
+          },
+          {
+            "textEn": "Sparrow",
+            "textNe": "भँगेरा"
+          },
+          {
+            "textEn": "Crane",
+            "textNe": "सारस"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The Danphe is Nepal's national bird.",
+        "explanationNe": "डाँफे नेपालको राष्ट्रिय पक्षी हो।"
+      },
+      {
+        "id": 1176,
+        "questionEn": "What is the official language of Nepal's government work?",
+        "questionNe": "नेपालको सरकारी कामकाजको भाषा कुन हो?",
+        "options": [
+          {
+            "textEn": "English in Roman script",
+            "textNe": "रोमन लिपिमा लेखिने अंग्रेजी भाषा"
+          },
+          {
+            "textEn": "Hindi",
+            "textNe": "हिन्दी भाषा"
+          },
+          {
+            "textEn": "Nepali in Devanagari script",
+            "textNe": "देवनागरी लिपिमा लेखिने नेपाली भाषा"
+          },
+          {
+            "textEn": "Sanskrit only",
+            "textNe": "संस्कृत भाषा मात्र"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "Nepali written in the Devanagari script is the official language of Nepal.",
+        "explanationNe": "देवनागरी लिपिमा लेखिने नेपाली भाषा नेपालको सरकारी कामकाजको भाषा हो।"
+      },
+      {
+        "id": 1177,
+        "questionEn": "What happens to a law that conflicts with the Constitution?",
+        "questionNe": "संविधानसँग बाझिने कानूनको के हुन्छ?",
+        "options": [
+          {
+            "textEn": "It is void to the extent of the conflict",
+            "textNe": "बाझिएको हदसम्म अमान्य हुन्छ"
+          },
+          {
+            "textEn": "It overrides the Constitution",
+            "textNe": "संविधानभन्दा माथि हुन्छ"
+          },
+          {
+            "textEn": "It applies only in Kathmandu",
+            "textNe": "काठमाडौंमा मात्र लागू हुन्छ"
+          },
+          {
+            "textEn": "It becomes a new article",
+            "textNe": "नयाँ धारा बन्छ"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The Constitution is Nepal's fundamental law, so any law that conflicts with it is void to that extent.",
+        "explanationNe": "संविधान नेपालको मूल कानून भएकाले यससँग बाझिने कानून बाझिएको हदसम्म अमान्य हुन्छ।"
+      },
+      {
+        "id": 1178,
+        "questionEn": "Which colour does the Constitution name as Nepal's national colour?",
+        "questionNe": "संविधानले कुन रंगलाई नेपालको राष्ट्रिय रंग तोकेको छ?",
+        "options": [
+          {
+            "textEn": "Crimson (simrik)",
+            "textNe": "सिम्रिक"
+          },
+          {
+            "textEn": "Green",
+            "textNe": "हरियो"
+          },
+          {
+            "textEn": "Yellow",
+            "textNe": "पहेँलो"
+          },
+          {
+            "textEn": "Black",
+            "textNe": "कालो"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "Crimson (simrik) is Nepal's national colour.",
+        "explanationNe": "सिम्रिक नेपालको राष्ट्रिय रंग हो।"
+      },
+      {
+        "id": 1179,
+        "questionEn": "How does the Constitution describe citizenship in federal Nepal?",
+        "questionNe": "संघीय नेपालमा नागरिकताको स्वरूप संविधानले कसरी बताएको छ?",
+        "options": [
+          {
+            "textEn": "Separate citizenship for each Province",
+            "textNe": "प्रत्येक प्रदेशको छुट्टाछुट्टै नागरिकता"
+          },
+          {
+            "textEn": "Citizenship only for people born in Kathmandu",
+            "textNe": "काठमाडौंमा जन्मेकालाई मात्र नागरिकता"
+          },
+          {
+            "textEn": "Single federal citizenship with provincial identity",
+            "textNe": "प्रादेशिक पहिचान सहितको एकल संघीय नागरिकता"
+          },
+          {
+            "textEn": "Citizenship renewed every year",
+            "textNe": "हरेक वर्ष नवीकरण गर्नुपर्ने नागरिकता"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "Nepal has a single federal citizenship that carries provincial identity.",
+        "explanationNe": "नेपालमा प्रादेशिक पहिचान सहितको एकल संघीय नागरिकताको व्यवस्था छ।"
+      }
+    ]
+  },
+  "2026-12-28": {
+    "id": "2026-12-28",
+    "title": "Challenge #303",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1180,
+        "questionEn": "Under the right relating to food, who has the right relating to food?",
+        "questionNe": "खाद्य सम्बन्धी हक अनुसार खाद्य सम्बन्धी हक कसलाई छ?",
+        "options": [
+          {
+            "textEn": "Only farmers",
+            "textNe": "किसानलाई मात्र"
+          },
+          {
+            "textEn": "Every citizen",
+            "textNe": "प्रत्येक नागरिक"
+          },
+          {
+            "textEn": "Only government employees",
+            "textNe": "सरकारी कर्मचारीलाई मात्र"
+          },
+          {
+            "textEn": "Only children under five",
+            "textNe": "पाँच वर्षमुनिका बालबालिकालाई मात्र"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "Every citizen has the right relating to food, including the right to be safe from danger to life due to food scarcity.",
+        "explanationNe": "प्रत्येक नागरिकलाई खाद्य सम्बन्धी हक छ, जसमा खाद्यवस्तुको अभावमा जीवन जोखिममा पर्नबाट सुरक्षित हुने हक पनि पर्छ।"
+      },
+      {
+        "id": 1181,
+        "questionEn": "Where does the Constitution forbid untouchability and caste discrimination?",
+        "questionNe": "संविधानले छुवाछूत र भेदभाव कहाँ निषेध गरेको छ?",
+        "options": [
+          {
+            "textEn": "Only in temples",
+            "textNe": "मन्दिरमा मात्र"
+          },
+          {
+            "textEn": "Only in government offices",
+            "textNe": "सरकारी कार्यालयमा मात्र"
+          },
+          {
+            "textEn": "Only in schools",
+            "textNe": "विद्यालयमा मात्र"
+          },
+          {
+            "textEn": "In any private or public place",
+            "textNe": "कुनै पनि निजी तथा सार्वजनिक स्थानमा"
+          }
+        ],
+        "correctAnswerIndex": 3,
+        "explanationEn": "No one may face untouchability or discrimination in any private or public place on grounds such as caste or origin.",
+        "explanationNe": "उत्पत्ति, जात वा जाति जस्ता आधारमा कुनै पनि निजी तथा सार्वजनिक स्थानमा छुवाछूत वा भेदभाव गर्न पाइँदैन।"
+      },
+      {
+        "id": 1182,
+        "questionEn": "Which group is named among those with the right to social security?",
+        "questionNe": "सामाजिक सुरक्षाको हक पाउनेमा यीमध्ये कुन समूह उल्लेख छ?",
+        "options": [
+          {
+            "textEn": "Helpless single women",
+            "textNe": "असहाय एकल महिला"
+          },
+          {
+            "textEn": "Foreign tourists",
+            "textNe": "विदेशी पर्यटक"
+          },
+          {
+            "textEn": "Large companies",
+            "textNe": "ठूला कम्पनी"
+          },
+          {
+            "textEn": "Members of Parliament",
+            "textNe": "संसद सदस्य"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "Helpless single women, citizens with disabilities, children and other vulnerable citizens have the right to social security.",
+        "explanationNe": "असहाय एकल महिला, अपांगता भएका, बालबालिका लगायतका नागरिकलाई सामाजिक सुरक्षाको हक छ।"
+      },
+      {
+        "id": 1183,
+        "questionEn": "Under the right to communication, can news or articles be censored before they are published?",
+        "questionNe": "सञ्चारको हक अनुसार कुनै समाचार वा लेखको प्रकाशन गर्न पूर्व प्रतिबन्ध लगाउन सकिन्छ?",
+        "options": [
+          {
+            "textEn": "Yes, all news needs government approval first",
+            "textNe": "सकिन्छ, सबै समाचारलाई पहिले सरकारी स्वीकृति चाहिन्छ"
+          },
+          {
+            "textEn": "No, prior censorship is not allowed",
+            "textNe": "सकिँदैन, पूर्व प्रतिबन्ध लगाइने छैन"
+          },
+          {
+            "textEn": "Only online news can be published freely",
+            "textNe": "अनलाइन समाचार मात्र स्वतन्त्र रूपमा प्रकाशन गर्न सकिन्छ"
+          },
+          {
+            "textEn": "Only with the Chief Justice's permission",
+            "textNe": "प्रधान न्यायाधीशको अनुमतिमा मात्र"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The Constitution bans prior censorship of news and other material in print, broadcast or electronic media.",
+        "explanationNe": "संविधानले छापा, प्रसारण वा विद्युतीय माध्यमबाट हुने समाचार र अन्य सामग्रीको प्रकाशनमा पूर्व प्रतिबन्ध लगाउन रोकेको छ।"
+      },
+      {
+        "id": 1184,
+        "questionEn": "Under the rights of the child, children may not be recruited into which of these?",
+        "questionNe": "बालबालिकाको हक अनुसार बालबालिकालाई यीमध्ये कुनमा भर्ना गर्न पाइँदैन?",
+        "options": [
+          {
+            "textEn": "The army, police or armed groups",
+            "textNe": "सेना, प्रहरी वा सशस्त्र समूह"
+          },
+          {
+            "textEn": "A school library",
+            "textNe": "विद्यालयको पुस्तकालय"
+          },
+          {
+            "textEn": "A children's choir",
+            "textNe": "बाल गायक समूह"
+          },
+          {
+            "textEn": "A school football team",
+            "textNe": "विद्यालयको फुटबल टोली"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "No child may be recruited into or used by the army, police or any armed group.",
+        "explanationNe": "कुनै पनि बालबालिकालाई सेना, प्रहरी वा सशस्त्र समूहमा भर्ना गर्न वा प्रयोग गर्न पाइँदैन।"
+      }
+    ]
+  },
+  "2026-12-29": {
+    "id": "2026-12-29",
+    "title": "Challenge #304",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1185,
+        "questionEn": "What does the Constitution call the main duty of the President?",
+        "questionNe": "संविधान अनुसार राष्ट्रपतिको प्रमुख कर्तव्य के हो?",
+        "options": [
+          {
+            "textEn": "To command the army in war",
+            "textNe": "युद्धमा सेनाको कमान्ड गर्नु"
+          },
+          {
+            "textEn": "To decide court cases",
+            "textNe": "मुद्दाको फैसला गर्नु"
+          },
+          {
+            "textEn": "To abide by and protect the Constitution",
+            "textNe": "संविधानको पालन र संरक्षण गर्नु"
+          },
+          {
+            "textEn": "To collect taxes",
+            "textNe": "कर उठाउनु"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "The President's main duty is to abide by and protect the Constitution.",
+        "explanationNe": "संविधानको पालन र संरक्षण गर्नु राष्ट्रपतिको प्रमुख कर्तव्य हो।"
+      },
+      {
+        "id": 1186,
+        "questionEn": "To whom does the Vice-President submit a written resignation?",
+        "questionNe": "उपराष्ट्रपतिले लिखित राजीनामा कसका समक्ष दिन्छन्?",
+        "options": [
+          {
+            "textEn": "The President",
+            "textNe": "राष्ट्रपति"
+          },
+          {
+            "textEn": "The Prime Minister",
+            "textNe": "प्रधानमन्त्री"
+          },
+          {
+            "textEn": "The Chief Justice",
+            "textNe": "प्रधान न्यायाधीश"
+          },
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The Vice-President's office becomes vacant when they resign in writing to the President.",
+        "explanationNe": "उपराष्ट्रपतिले राष्ट्रपति समक्ष लिखित राजीनामा दिएमा उपराष्ट्रपतिको पद रिक्त हुन्छ।"
+      },
+      {
+        "id": 1187,
+        "questionEn": "The Prime Minister's office becomes vacant if they stop being a member of which House?",
+        "questionNe": "प्रधानमन्त्री कुन सदनको सदस्य नरहेमा निजको पद रिक्त हुन्छ?",
+        "options": [
+          {
+            "textEn": "A Provincial Assembly",
+            "textNe": "प्रदेश सभा"
+          },
+          {
+            "textEn": "The House of Representatives",
+            "textNe": "प्रतिनिधि सभा"
+          },
+          {
+            "textEn": "A Village Assembly",
+            "textNe": "गाउँ सभा"
+          },
+          {
+            "textEn": "A Municipal Assembly",
+            "textNe": "नगर सभा"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The Prime Minister must remain a member of the House of Representatives; otherwise the office becomes vacant.",
+        "explanationNe": "प्रधानमन्त्री प्रतिनिधि सभाको सदस्य नरहेमा निजको पद रिक्त हुन्छ।"
+      },
+      {
+        "id": 1188,
+        "questionEn": "Most of the President's functions are carried out on the recommendation and consent of which body?",
+        "questionNe": "राष्ट्रपतिका अधिकांश कार्य कुन निकायको सिफारिस र सम्मतिबाट हुन्छन्?",
+        "options": [
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          },
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          },
+          {
+            "textEn": "A Provincial Assembly",
+            "textNe": "प्रदेश सभा"
+          },
+          {
+            "textEn": "The Council of Ministers",
+            "textNe": "मन्त्रिपरिषद्"
+          }
+        ],
+        "correctAnswerIndex": 3,
+        "explanationEn": "Except where the Constitution names another body, the President acts on the recommendation and consent of the Council of Ministers, sent through the Prime Minister.",
+        "explanationNe": "संविधानले अर्को निकाय तोकेकोमा बाहेक राष्ट्रपतिका कार्य प्रधानमन्त्री मार्फत पेश हुने मन्त्रिपरिषद्को सिफारिस र सम्मतिबाट हुन्छन्।"
+      },
+      {
+        "id": 1189,
+        "questionEn": "A Minister who is not a member of the Federal Parliament must become one within how long of taking the oath?",
+        "questionNe": "संघीय संसदको सदस्य नभएको मन्त्रीले शपथ लिएको मितिले कति समयभित्र संसदको सदस्यता प्राप्त गर्नु पर्छ?",
+        "options": [
+          {
+            "textEn": "One month",
+            "textNe": "एक महीना"
+          },
+          {
+            "textEn": "Six months",
+            "textNe": "छ महीना"
+          },
+          {
+            "textEn": "Two years",
+            "textNe": "दुई वर्ष"
+          },
+          {
+            "textEn": "Five years",
+            "textNe": "पाँच वर्ष"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "A non-member appointed as Minister must become a member of the Federal Parliament within six months of taking the oath.",
+        "explanationNe": "संसद सदस्य नभई मन्त्री नियुक्त व्यक्तिले शपथ लिएको छ महीनाभित्र संघीय संसदको सदस्यता प्राप्त गर्नु पर्छ।"
+      }
+    ]
+  },
+  "2026-12-30": {
+    "id": "2026-12-30",
+    "title": "Challenge #305",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1190,
+        "questionEn": "A member of the Federal Parliament submits a written resignation to whom?",
+        "questionNe": "संघीय संसदका सदस्यले लिखित राजीनामा कसका समक्ष दिन्छन्?",
+        "options": [
+          {
+            "textEn": "The Chief Justice",
+            "textNe": "प्रधान न्यायाधीश"
+          },
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          },
+          {
+            "textEn": "The Speaker or the Chairperson",
+            "textNe": "सभामुख वा अध्यक्ष"
+          },
+          {
+            "textEn": "The Provincial Head",
+            "textNe": "प्रदेश प्रमुख"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "A member's seat becomes vacant when they resign in writing to the Speaker or the Chairperson.",
+        "explanationNe": "सदस्यले सभामुख वा अध्यक्ष समक्ष लिखित राजीनामा दिएमा निजको स्थान रिक्त हुन्छ।"
+      },
+      {
+        "id": 1191,
+        "questionEn": "What must a member of Parliament do before taking part in a House meeting for the first time?",
+        "questionNe": "संसद सदस्यले सदनको बैठकमा पहिलो पटक भाग लिनु अघि के गर्नु पर्छ?",
+        "options": [
+          {
+            "textEn": "Take an oath",
+            "textNe": "शपथ लिनु"
+          },
+          {
+            "textEn": "Pass a written exam",
+            "textNe": "लिखित परीक्षा पास गर्नु"
+          },
+          {
+            "textEn": "Pay a fee",
+            "textNe": "शुल्क तिर्नु"
+          },
+          {
+            "textEn": "Get the Chief Justice's approval",
+            "textNe": "प्रधान न्यायाधीशको स्वीकृति लिनु"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "Every member must take an oath before taking part in a House or committee meeting for the first time.",
+        "explanationNe": "प्रत्येक सदस्यले सदन वा समितिको बैठकमा पहिलो पटक भाग लिनु अघि शपथ लिनु पर्छ।"
+      },
+      {
+        "id": 1192,
+        "questionEn": "If the National Assembly Chairperson is not present, who presides over the House?",
+        "questionNe": "राष्ट्रिय सभाका अध्यक्ष उपस्थित नभएमा सभाको अध्यक्षता को गर्छन्?",
+        "options": [
+          {
+            "textEn": "The President",
+            "textNe": "राष्ट्रपति"
+          },
+          {
+            "textEn": "The Speaker of the House of Representatives",
+            "textNe": "प्रतिनिधि सभाका सभामुख"
+          },
+          {
+            "textEn": "The Chief Justice",
+            "textNe": "प्रधान न्यायाधीश"
+          },
+          {
+            "textEn": "The Vice-Chairperson of the National Assembly",
+            "textNe": "राष्ट्रिय सभाको उपाध्यक्ष"
+          }
+        ],
+        "correctAnswerIndex": 3,
+        "explanationEn": "The Vice-Chairperson chairs the National Assembly when the Chairperson is absent.",
+        "explanationNe": "राष्ट्रिय सभाको अध्यक्षको अनुपस्थितिमा उपाध्यक्षले अध्यक्षता गर्छन्।"
+      },
+      {
+        "id": 1193,
+        "questionEn": "What does the Constitution require when electing the National Assembly's Chairperson and Vice-Chairperson?",
+        "questionNe": "राष्ट्रिय सभाको अध्यक्ष र उपाध्यक्षको निर्वाचन गर्दा संविधानले के अनिवार्य गरेको छ?",
+        "options": [
+          {
+            "textEn": "Both must be lawyers",
+            "textNe": "दुवै कानून व्यवसायी हुनु पर्ने"
+          },
+          {
+            "textEn": "One of the two must be a woman",
+            "textNe": "दुई मध्ये एक जना महिला हुनु पर्ने"
+          },
+          {
+            "textEn": "Both must be over 70",
+            "textNe": "दुवै ७० वर्षमाथिका हुनु पर्ने"
+          },
+          {
+            "textEn": "Both must come from the same Province",
+            "textNe": "दुवै एउटै प्रदेशका हुनु पर्ने"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "One of the National Assembly's Chairperson and Vice-Chairperson must be a woman.",
+        "explanationNe": "राष्ट्रिय सभाको अध्यक्ष र उपाध्यक्ष मध्ये एक जना महिला हुनु पर्छ।"
+      },
+      {
+        "id": 1194,
+        "questionEn": "Once elected or nominated, how many years does a National Assembly member serve?",
+        "questionNe": "निर्वाचित वा मनोनीत भएपछि राष्ट्रिय सभाका सदस्य कति वर्षसम्म पदमा रहन्छन्?",
+        "options": [
+          {
+            "textEn": "1 year",
+            "textNe": "१ वर्ष"
+          },
+          {
+            "textEn": "3 years",
+            "textNe": "३ वर्ष"
+          },
+          {
+            "textEn": "6 years",
+            "textNe": "६ वर्ष"
+          },
+          {
+            "textEn": "10 years",
+            "textNe": "१० वर्ष"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "National Assembly members serve six years, and one third of them retire every two years.",
+        "explanationNe": "राष्ट्रिय सभाका सदस्यको पदावधि छ वर्षको हुन्छ र प्रत्येक दुई वर्षमा एक तिहाइको पदावधि सकिन्छ।"
+      }
+    ]
+  },
+  "2026-12-31": {
+    "id": "2026-12-31",
+    "title": "Challenge #306",
+    "questionsCount": "5",
+    "duration": "5",
+    "questions": [
+      {
+        "id": 1195,
+        "questionEn": "Which constitutional body holds exams to select candidates for civil service posts?",
+        "questionNe": "निजामती सेवाको पदमा नियुक्तिका लागि उम्मेदवार छनौट गर्न परीक्षा कुन संवैधानिक निकायले सञ्चालन गर्छ?",
+        "options": [
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          },
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          },
+          {
+            "textEn": "The Public Service Commission",
+            "textNe": "लोक सेवा आयोग"
+          },
+          {
+            "textEn": "The National Assembly",
+            "textNe": "राष्ट्रिय सभा"
+          }
+        ],
+        "correctAnswerIndex": 2,
+        "explanationEn": "The Public Service Commission conducts exams to choose suitable candidates for civil service posts.",
+        "explanationNe": "लोक सेवा आयोगले निजामती सेवाको पदका लागि उपयुक्त उम्मेदवार छनौट गर्न परीक्षा सञ्चालन गर्छ।"
+      },
+      {
+        "id": 1196,
+        "questionEn": "Who audits the accounts of government offices, the Supreme Court and the Federal Parliament?",
+        "questionNe": "सरकारी कार्यालय, सर्वोच्च अदालत र संघीय संसदको लेखापरीक्षण कसले गर्छ?",
+        "options": [
+          {
+            "textEn": "The Auditor General",
+            "textNe": "महालेखा परीक्षक"
+          },
+          {
+            "textEn": "The Attorney General",
+            "textNe": "महान्यायाधिवक्ता"
+          },
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          },
+          {
+            "textEn": "The Speaker",
+            "textNe": "सभामुख"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The Auditor General audits the accounts of federal and provincial offices, courts, Parliament and the security forces.",
+        "explanationNe": "महालेखा परीक्षकले संघीय तथा प्रादेशिक कार्यालय, अदालत, संसद र सुरक्षा निकायको लेखापरीक्षण गर्छन्।"
+      },
+      {
+        "id": 1197,
+        "questionEn": "Which body holds a referendum on a matter of national importance?",
+        "questionNe": "राष्ट्रिय महत्वको विषयमा जनमत संग्रह कसले गराउँछ?",
+        "options": [
+          {
+            "textEn": "The Supreme Court",
+            "textNe": "सर्वोच्च अदालत"
+          },
+          {
+            "textEn": "The Election Commission",
+            "textNe": "निर्वाचन आयोग"
+          },
+          {
+            "textEn": "The National Human Rights Commission",
+            "textNe": "राष्ट्रिय मानव अधिकार आयोग"
+          },
+          {
+            "textEn": "The Public Service Commission",
+            "textNe": "लोक सेवा आयोग"
+          }
+        ],
+        "correctAnswerIndex": 1,
+        "explanationEn": "The Election Commission holds referendums on matters of national importance.",
+        "explanationNe": "निर्वाचन आयोगले राष्ट्रिय महत्वको विषयमा जनमत संग्रह गराउँछ।"
+      },
+      {
+        "id": 1198,
+        "questionEn": "How long is the term of office of the Chief Justice?",
+        "questionNe": "प्रधान न्यायाधीशको पदावधि कति वर्षको हुन्छ?",
+        "options": [
+          {
+            "textEn": "2 years",
+            "textNe": "२ वर्ष"
+          },
+          {
+            "textEn": "10 years",
+            "textNe": "१० वर्ष"
+          },
+          {
+            "textEn": "15 years",
+            "textNe": "१५ वर्ष"
+          },
+          {
+            "textEn": "6 years",
+            "textNe": "६ वर्ष"
+          }
+        ],
+        "correctAnswerIndex": 3,
+        "explanationEn": "The Chief Justice serves a term of six years.",
+        "explanationNe": "प्रधान न्यायाधीशको पदावधि छ वर्षको हुन्छ।"
+      },
+      {
+        "id": 1199,
+        "questionEn": "Which of these is a commission set up by the Constitution?",
+        "questionNe": "यीमध्ये कुन संविधानद्वारा स्थापित आयोग हो?",
+        "options": [
+          {
+            "textEn": "Tharu Commission",
+            "textNe": "थारू आयोग"
+          },
+          {
+            "textEn": "Nepal Tourism Board",
+            "textNe": "नेपाल पर्यटन बोर्ड"
+          },
+          {
+            "textEn": "Nepal Rastra Bank",
+            "textNe": "नेपाल राष्ट्र बैंक"
+          },
+          {
+            "textEn": "Nepal Airlines Corporation",
+            "textNe": "नेपाल वायुसेवा निगम"
+          }
+        ],
+        "correctAnswerIndex": 0,
+        "explanationEn": "The Constitution creates a Tharu Commission, along with commissions for Madhesi, Muslim, Dalit and other communities.",
+        "explanationNe": "संविधानले थारू आयोग, मधेशी आयोग, मुस्लिम आयोग, राष्ट्रिय दलित आयोग लगायतका आयोगको व्यवस्था गरेको छ।"
+      }
+    ]
   }
 }
